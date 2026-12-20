@@ -1,0 +1,1152 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>Brody — Brand &amp; E-commerce Visual Designer｜作品集</title>
+<meta name="description" content="Brody 作品集：LE BORN、Neogence、gozo 與外包接案，共 259 件品牌與電商視覺設計，依系列與品項篩選、圖片完整展示。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{
+--ink:#424242;
+--dark:#2B2B2B;
+--paper:#F0F0F0;
+--hover:#9E9E9E;
+--box:rgba(66,66,66,.78);
+--line:#D6D6D6;
+--line-soft:rgba(66,66,66,.14);
+--nav-h:64px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:auto}
+body{
+margin:0;background:var(--paper);color:var(--ink);
+font-family:Arial,"Noto Sans TC",sans-serif;font-weight:400;
+font-size:16px;line-height:1.75;letter-spacing:.02em;
+-webkit-font-smoothing:antialiased;
+padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+}
+/* 所有圖片完整展示：contain、不裁切、不拉伸，容器透明讓底色透出 */
+img{display:block;max-width:100%;object-fit:contain;object-position:center center;background:transparent}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:var(--ink)}
+::selection{background:var(--ink);color:var(--paper)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.wrap{max-width:1320px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+.eyebrow{font-family:Arial,sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;line-height:1.6}
+.page{display:none}
+.page.active{display:block;animation:pagein 0.45s ease both}
+@keyframes pagein{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+/* ---------- top navigation (page switcher) ---------- */
+/* 非固定：跟著頁面捲走，捲動時不擋內容 */
+.topnav{height:var(--nav-h);background:var(--paper);
+border-bottom:1px solid var(--line)}
+.topnav>.wrap{display:flex;align-items:center;gap:clamp(14px,3vw,36px);height:100%}
+.brandmark{flex:0 0 auto;font-size:15px;letter-spacing:.22em;text-transform:uppercase;
+padding:6px 0;text-align:left}
+.brandmark small{display:block;font-size:9px;letter-spacing:.18em;color:var(--ink);opacity:.75;margin-top:1px}
+.pagenav{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+padding:4px 2px;margin-left:auto;min-width:0;justify-content:flex-start}
+.pagenav::-webkit-scrollbar{display:none}
+.nav-btn{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;text-align:center;
+padding:8px 16px;min-height:40px;
+background:var(--box);color:var(--paper);
+font-size:14px;letter-spacing:.12em;text-indent:.12em;line-height:1;white-space:nowrap;
+transition:background 0.25s ease,color 0.25s ease}
+.nav-btn:hover{background:var(--hover);color:var(--dark)}
+.nav-btn[aria-current="page"]{background:var(--ink);color:var(--paper)}
+
+/* ---------- hero ---------- */
+.hero{padding:clamp(36px,5vw,56px) 0 clamp(36px,5vw,56px)}
+.hero-top{display:grid;grid-template-columns:minmax(0,1fr);
+gap:clamp(20px,3vw,32px);align-items:start;justify-items:start;text-align:left}
+.hero-labels{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:10px 22px;margin:0 0 clamp(18px,2.5vw,28px)}
+.hero-labels span{position:relative;padding-left:16px}
+.hero-labels span::before{content:"";position:absolute;left:0;top:50%;width:6px;height:6px;
+margin-top:-3px;border-radius:50%;background:var(--ink)}
+h1{margin:0;font-weight:400;line-height:1.5}
+h1>.en{display:block;font-size:clamp(11px,1.8vw,18px);letter-spacing:.24em;text-transform:uppercase;line-height:1.5}
+.hero-intro{margin:0;font-size:16px;line-height:1.85;max-width:48em;text-align:left}
+.hero-intro-en{margin:18px 0 0;font-size:14.5px;line-height:1.75;max-width:52em;text-align:left}
+.hero-facts{display:flex;flex-wrap:wrap;justify-content:flex-start;text-align:left;gap:12px 36px;margin:clamp(32px,4vw,48px) 0 0;
+padding:20px 0 0;border-top:1px solid var(--line);list-style:none}
+.hero-facts li{font-size:14px;letter-spacing:.06em}
+.hero-facts b{display:block;font-weight:400;font-size:26px;line-height:1.3;letter-spacing:.02em}
+.hero-link{display:inline-block;margin-top:clamp(28px,4vw,40px);margin-left:0;margin-right:28px;font-size:13px;letter-spacing:.24em;
+text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:6px;background:none}
+.hero-link:hover{border-bottom-color:var(--hover)}
+/* 手機版專用：第一張大 KV 提到簡介下方，首屏就看得到作品圖（桌機隱藏，用品牌分區原位置） */
+.hero-kv{display:none}
+/* 精選四張：格狀排列、格間留白、無邊框陰影、等高框架完整展示 */
+.featured{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+gap:clamp(20px,2.4vw,32px);padding-bottom:clamp(8px,2vw,20px)}
+.feat{display:block;width:100%;text-align:center;padding:0}
+.feat,.feat:hover,.feat:focus-visible{background:transparent}
+.feat>.frame{display:block;background:transparent;aspect-ratio:9/16;overflow:hidden}
+.feat img{width:100%;height:100%;transition:transform 0.45s ease}
+.feat:hover img,.feat:focus-visible img{transform:scale(1.1)}
+.feat>.cap{display:block;padding:8pt 0 0;text-align:center}
+.feat .meta{display:block;font-family:Arial,sans-serif;font-size:11px;letter-spacing:.12em;
+text-transform:uppercase;line-height:1.7;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.feat .meta>.brand{font-size:14px;letter-spacing:.08em;text-transform:none}
+.feat .t{display:block;margin-top:6px;font-size:17px;line-height:1.55;letter-spacing:.04em}
+.feat:hover .t{text-decoration:underline;text-underline-offset:5px}
+figcaption{display:flex;justify-content:center;text-align:center;gap:16px;flex-wrap:wrap;
+padding:8pt 0 0;font-size:13px;letter-spacing:.06em;line-height:1.6}
+figcaption>.cat{font-family:Arial,sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;padding-top:3px}
+/* 首頁品牌分區：LE BORN → Neogence → gozo，由上往下 */
+.brand-block{padding-top:clamp(64px,8vw,112px)}
+.brand-block:first-of-type{padding-top:clamp(8px,2vw,24px)}
+.brand-block-head{display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;text-align:left;gap:18px;flex-wrap:wrap;
+padding:clamp(24px,3.5vw,40px) 0 clamp(28px,4vw,44px)}
+.brand-block-head .enter{font-size:13px;letter-spacing:.24em;padding:0 0 6px;
+border-bottom:1px solid var(--ink);white-space:nowrap}
+.brand-block-head .enter:hover{border-bottom-color:var(--hover)}
+.brand-kv{display:block;width:calc(min(1320px,100%) - 2*clamp(20px,5vw,64px));margin:0 auto;padding:0;overflow:hidden}
+.brand-kv img{width:100%;height:auto;margin:0 auto;transition:transform 0.45s ease}
+.brand-kv:hover img,.brand-kv:focus-visible img{transform:scale(1.1)}
+.brand-block .featured{padding-top:clamp(28px,4vw,44px)}
+.featured.ratio-wide .feat>.frame{aspect-ratio:4/3}
+.featured.ratio-square .feat>.frame{aspect-ratio:1/1}
+
+/* ---------- section heads ---------- */
+.sec-head{padding-top:clamp(56px,7vw,96px)}
+.page-head{padding-top:clamp(40px,6vw,72px)}
+.sec-rule{display:flex;align-items:baseline;justify-content:flex-start;text-align:left;gap:18px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.sec-rule>.no{font-size:12px;letter-spacing:.16em}
+.sec-title-row{display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;text-align:left;gap:18px;flex-wrap:wrap;
+padding:clamp(28px,4vw,44px) 0 clamp(36px,5vw,56px)}
+h2{margin:0;font-weight:400;font-size:clamp(36px,4.5vw,56px);line-height:1.2;letter-spacing:.02em}
+.sec-note{margin:0;font-size:15px;line-height:1.8;max-width:30em}
+
+/* ---------- dark band ---------- */
+.dark{margin-top:clamp(88px,11vw,144px);background:linear-gradient(180deg,#424242,#2B2B2B);color:var(--paper)}
+.dark>.wrap{padding-top:clamp(72px,9vw,112px);padding-bottom:clamp(72px,9vw,112px)}
+.dark-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(40px,6vw,96px)}
+.dark h2{color:var(--paper)}
+.dark .lede{margin:24px 0 0;font-size:16px;line-height:1.85;max-width:30em;color:rgba(240,240,240,.88)}
+.dark .big-no{margin:clamp(36px,5vw,56px) 0 0;font-size:clamp(64px,8vw,104px);line-height:1;letter-spacing:.01em}
+.dark .big-no small{display:block;margin-top:12px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:rgba(240,240,240,.75)}
+.caps{margin:0;padding:0;list-style:none}
+.caps li{border-top:1px solid rgba(240,240,240,.25)}
+.caps li:last-child{border-bottom:1px solid rgba(240,240,240,.25)}
+.caps .cap{display:grid;grid-template-columns:52px 1fr;gap:20px;align-items:start;
+width:100%;text-align:left;padding:22px 0;color:var(--paper)}
+.caps .n{font-size:12px;letter-spacing:.16em;padding-top:6px;color:rgba(240,240,240,.7)}
+.caps h3{margin:0;font-weight:400;font-size:20px;letter-spacing:.06em;line-height:1.5}
+.caps h3>.en{margin-left:14px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(240,240,240,.65)}
+.caps p{margin:6px 0 0;font-size:14.5px;line-height:1.8;color:rgba(240,240,240,.85);max-width:36em}
+.dark{text-align:left}
+.dark .lede{margin-left:0;margin-right:0}
+.caps .cap{grid-template-columns:52px 1fr;justify-items:start;text-align:left;gap:20px}
+.caps .n{padding-top:6px}
+.caps h3>.en{display:inline;margin:0 0 0 14px}
+
+
+/* ---------- brand filter + gallery ---------- */
+.brandbar{display:flex;align-items:center;justify-content:center;text-align:center;gap:8px 28px;flex-wrap:wrap;
+padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.brand-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;
+padding:6px 0 8px;font-size:14px;letter-spacing:.1em;text-indent:.1em;line-height:1.4;color:var(--ink);text-align:center}
+.brand-btn::after{content:"";position:absolute;left:0;right:100%;bottom:2px;height:1px;background:var(--ink);transition:right 0.3s ease}
+.brand-btn:hover::after{right:0;background:var(--hover)}
+.brand-btn[aria-pressed="true"]::after{right:0}
+.brandbar>.count{margin-left:0;font-size:13px;letter-spacing:.14em;white-space:nowrap}
+/* LE BORN / Neogence 系列列：與 gozo 品項頁籤同款小字，純文字＋選中底線 */
+.seriesbar{display:flex;align-items:center;justify-content:center;text-align:center;gap:8px 28px;flex-wrap:wrap;padding:20px 0}
+.seriesbar.merged{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0}
+.seriesbar>.count{font-size:13px;letter-spacing:.14em;white-space:nowrap;margin-left:0}
+.series-btn{flex:0 1 auto;position:relative;display:inline-flex;align-items:center;justify-content:center;
+padding:6px 0 8px;font-size:14px;letter-spacing:.1em;text-indent:.1em;line-height:1.4;color:var(--ink);
+text-align:center;white-space:normal}
+.series-btn::after{content:"";position:absolute;left:0;right:100%;bottom:2px;height:1px;background:var(--ink);transition:right 0.3s ease}
+.series-btn:hover::after{right:0;background:var(--hover)}
+.series-btn[aria-pressed="true"]::after{right:0}
+.wall{padding:0 0 clamp(72px,9vw,120px)}
+.series-group{padding-top:clamp(44px,5vw,64px)}
+.series-group:first-child{padding-top:clamp(36px,4vw,52px)}
+.series-head{display:flex;align-items:baseline;justify-content:flex-start;text-align:left;gap:16px;flex-wrap:wrap;
+padding:0 0 18px;border-bottom:1px solid var(--line);margin-bottom:clamp(28px,3.5vw,40px)}
+.series-head>h3{margin:0;font-weight:400;font-size:clamp(21px,2.4vw,27px);line-height:1.4;letter-spacing:.04em}
+.series-head>.cnt{font-size:12px;letter-spacing:.14em;opacity:.75}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+column-gap:clamp(20px,2.4vw,32px);row-gap:clamp(48px,5vw,64px);align-items:start}
+.card{margin:0;cursor:pointer;animation:fadein 0.45s ease both}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+.card,.card:hover,.card:focus-visible{background:transparent}
+.card>.frame{background:transparent;aspect-ratio:4/3;overflow:hidden}
+.card img{width:100%;height:100%;transition:transform 0.45s ease}
+.card:hover img,.card:focus-visible img{transform:scale(1.1)}
+.card figcaption{display:block;padding:8pt 0 0;text-align:center}
+.card>figcaption>.t{display:block;font-size:19px;line-height:1.55;letter-spacing:.04em;
+min-height:1.55em}
+.card>figcaption>.meta{display:block;margin-top:5px;font-family:Arial,sans-serif;font-size:11px;
+letter-spacing:.1em;line-height:1.7;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:.85}
+.card:hover>figcaption>.t{text-decoration:underline;text-underline-offset:5px}
+/* 外包接案 / gozo：圖片下方不放作品介紹，列距收緊 */
+.gallery.no-cap{row-gap:clamp(24px,3vw,36px)}
+.featured.no-cap{row-gap:clamp(20px,2.4vw,32px)}
+.empty{display:none;padding:72px 0 96px;text-align:center;letter-spacing:.14em}
+
+/* ---------- brand page head visual + item tabs ---------- */
+.sec-title-row.solo{padding-bottom:clamp(24px,3vw,36px)}
+.brand-hero{margin:0 0 clamp(36px,5vw,56px)}
+.brand-hero img{width:100%;height:auto;aspect-ratio:16/9;margin:0 auto}
+
+/* ---------- about / footer ---------- */
+.about-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);
+gap:clamp(36px,6vw,96px);align-items:start;padding-bottom:clamp(8px,2vw,20px)}
+.about-bio{margin:0 0 clamp(44px,6vw,72px);text-align:left}
+.about-bio .eyebrow{margin:0 0 20px}
+.lede{margin:20px 0 0;font-size:15.5px;line-height:1.85;max-width:30em}
+.timeline{margin:0;padding:0;list-style:none}
+.timeline li{display:grid;grid-template-columns:152px 1fr;gap:20px;
+padding:16px 0;border-top:1px solid var(--line-soft);font-size:15px}
+.timeline li:last-child{border-bottom:1px solid var(--line-soft)}
+.yr{letter-spacing:.08em;white-space:nowrap}
+.contact{display:flex;justify-content:space-between;align-items:flex-start;gap:24px 40px;flex-wrap:wrap;
+margin:clamp(40px,5vw,60px) 0 clamp(56px,8vw,96px);padding-top:28px;border-top:1px solid var(--line);text-align:left}
+.contact .big{display:block;font-size:clamp(22px,3.2vw,34px);letter-spacing:.08em;line-height:1.4}
+.contact>.small{font-size:11px;letter-spacing:.2em;text-transform:uppercase;padding-top:10px}
+.contact-list{margin:18px 0 0;padding:0;list-style:none}
+.contact-list li{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;padding:7px 0;font-size:16px;line-height:1.6}
+.contact-list .k{flex:0 0 52px;font-family:Arial,sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;opacity:.8}
+.contact-list a{text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:2px;letter-spacing:.03em;word-break:break-all}
+.contact-list a:hover{border-bottom-width:2px;opacity:.65}
+.foot-contact{display:inline-flex;gap:8px 22px;flex-wrap:wrap;text-transform:none;letter-spacing:.04em;font-size:12.5px}
+.foot-contact a{text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
+.foot-contact a:hover{border-bottom-width:2px;opacity:.65}
+.site-foot{border-top:1px solid var(--line)}
+.site-foot>.wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+padding-top:22px;padding-bottom:28px;font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+
+/* ---------- lightbox ---------- */
+.lightbox{position:fixed;inset:0;z-index:60;display:none;background:#2B2B2B;color:var(--paper)}
+.lightbox.open{display:flex;flex-direction:column}
+.lb-head{display:flex;align-items:center;justify-content:space-between;gap:16px;
+padding:16px clamp(16px,4vw,40px)}
+.lb-meta{min-width:0}
+.lb-title{font-size:clamp(15px,2.2vw,19px);letter-spacing:.06em;line-height:1.5}
+.lb-sub{font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.8;margin-top:3px}
+.lb-btn{flex:0 0 auto;width:44px;height:44px;display:grid;place-items:center;
+background:var(--box);color:var(--paper);font-size:20px;line-height:1;transition:background 0.25s ease,color 0.25s ease}
+.lb-btn:hover{background:var(--hover);color:var(--dark)}
+#lbClose{margin-left:auto}
+.lb-stage{flex:1;min-height:0;display:flex;align-items:stretch;justify-content:center;
+gap:clamp(6px,2vw,20px);padding:0 clamp(10px,3vw,32px)}
+.lb-nav{align-self:center}
+.lb-scroll{overflow:hidden;flex:1;min-width:0;max-width:min(1100px,100%);
+display:flex;align-items:center;justify-content:center;background:transparent}
+.lb-scroll img{max-width:100%;max-height:100%;width:auto;height:auto}
+.lb-scroll.zoom{overflow-y:auto;overflow-x:hidden;align-items:flex-start;
+-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.lb-scroll.zoom img{width:min(920px,100%);max-width:100%;max-height:none;height:auto;margin:0 auto}
+.lb-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+padding:14px clamp(16px,4vw,40px) calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+font-size:12px;letter-spacing:.2em}
+.lb-hint{opacity:.75;letter-spacing:.12em}
+.lb-zoom{padding:8px 16px;min-height:38px;background:var(--box);color:var(--paper);
+font-size:13px;letter-spacing:.14em;transition:background 0.25s ease,color 0.25s ease}
+.lb-zoom:hover{background:var(--hover);color:var(--dark)}
+.lb-zoom[hidden]{display:none}
+
+@media (max-width:1020px){
+.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+.dark-grid{grid-template-columns:1fr}
+.brandmark small{display:none}
+}
+@media (max-width:720px){
+:root{--nav-h:58px}
+.brandmark{font-size:15px;letter-spacing:.22em}
+.nav-btn{padding:7px 12px;font-size:13px;min-height:38px}
+.hero{padding-top:24px}
+.hero-top{grid-template-columns:1fr;gap:8px}
+.hero-labels{margin-bottom:14px}
+.hero-link{margin-top:20px}
+/* 大 KV 上提到首屏：寬度對齊精選格（.wrap 內容寬），原品牌分區位置手機版隱藏不重複 */
+.hero-kv{display:block;width:100%;
+margin:28px 0 0;padding:0;overflow:hidden}
+.hero-kv img{width:100%;height:auto;transition:transform 0.45s ease}
+.hero-kv:hover img,.hero-kv:focus-visible img{transform:scale(1.1)}
+#page-home .brand-block:first-of-type .brand-kv{display:none}
+#page-home .brand-block:first-of-type .featured{padding-top:4px}
+.featured{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;row-gap:36px}
+.featured.no-cap{row-gap:14px}
+.feat .t{font-size:15px}
+.hero-facts{display:grid;grid-template-columns:1fr 1fr;gap:20px 24px}
+.about-grid{grid-template-columns:1fr}
+.gallery{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px;row-gap:44px}
+.card>figcaption>.t{font-size:15px;min-height:3.1em}
+.itembar{flex-wrap:wrap}
+.brand-btn{flex:0 1 auto;white-space:normal;text-align:center}
+/* 手機版導覽改兩列：第一列 BRODY 標誌（名字第一屏可見），第二列頁面按鈕 */
+.topnav{height:auto}
+.topnav>.wrap{flex-wrap:wrap;height:auto;gap:6px 0;padding:12px 12px 8px}
+.brandmark{display:block}
+.brandmark small{display:block}
+.pagenav{gap:2px;padding:4px 0;margin-left:0;width:100%;justify-content:space-between;overflow:visible}
+.nav-btn{flex:1 1 auto;justify-content:center;padding:7px 3px;font-size:12px;letter-spacing:.02em;text-indent:.02em}
+.timeline li{grid-template-columns:130px 1fr;gap:12px;font-size:14px}
+.lb-nav{width:38px;height:44px}
+.caps .cap{grid-template-columns:1fr;gap:6px}
+}
+@media (prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+.page.active,.card{animation:none}
+.card img,.feat img,.brand-kv img,.hero-kv img,.nav-btn,.lb-btn,.lb-zoom,.brand-btn::after,.series-btn::after{transition:none}
+.card:hover img,.feat:hover img,.brand-kv:hover img,.hero-kv:hover img{transform:none}
+}
+</style>
+</head>
+<body>
+
+<nav class="topnav" aria-label="頁面切換">
+<div class="wrap">
+<button class="brandmark" type="button" data-goto="home">Brody<small>Portfolio — Taipei</small></button>
+<div class="pagenav" id="pagenav">
+<button class="nav-btn" type="button" data-goto="home">首頁</button>
+<button class="nav-btn" type="button" data-goto="leborn">LE BORN</button>
+<button class="nav-btn" type="button" data-goto="neogence">Neogence</button>
+<button class="nav-btn" type="button" data-goto="gozo">gozo</button>
+<button class="nav-btn" type="button" data-goto="outsource">外包接案</button>
+<button class="nav-btn" type="button" data-goto="about">關於</button>
+</div>
+</div>
+</nav>
+
+<main>
+<!-- ================= 首頁 ================= -->
+<div class="page" id="page-home">
+<header class="wrap">
+<div class="hero">
+<div class="hero-top">
+<div>
+<p class="hero-labels eyebrow">
+<span>10+ Years</span><span>Brand</span><span>E-commerce</span><span>Key Visual</span>
+</p>
+<h1><span class="en">Brand &amp; E-commerce Visual Designer</span></h1>
+</div>
+<div>
+<p class="hero-intro">10 年以上品牌與電商視覺設計經驗，橫跨美妝保養、時尚電商與生活品牌。主導新品牌 LE BORN 視覺系統，負責 Neogence 全通路電商視覺，從新品 KV、產品銷售頁、檔期活動到社群素材，維持同一套視覺系統。</p>
+<button class="hero-link" type="button" data-goto="leborn">看作品 ↗</button>
+<button class="hero-link" type="button" data-goto="about">關於我 ↗</button>
+</div>
+</div>
+<button class="hero-kv" type="button" data-goto="leborn" aria-label="LE BORN 全系列（橫式），進入 LE BORN 頁">
+<img src="assets/home-01.webp" alt="LE BORN 全系列（橫式）" width="1600" height="900" fetchpriority="high" decoding="async">
+</button>
+<ul class="hero-facts">
+<li><b>10 年以上</b>設計經驗</li>
+<li><b>4</b>主分類 LE BORN・Neogence・gozo・外包接案</li>
+<li><b>7</b>大品項 KV・產品銷售頁・社群・EC電商・EC銷售頁・平面設計・網頁設計</li>
+<li><b data-total-count>259</b>件作品</li>
+</ul>
+</div>
+</header>
+
+<!-- 品牌分區：LE BORN → Neogence → gozo -->
+
+<section class="brand-block" aria-label="LE BORN 精選作品">
+<div class="wrap">
+<div class="sec-rule"><span class="no">01</span><span class="eyebrow">LE BORN — Selected Works</span></div>
+<div class="brand-block-head"><h2>LE BORN</h2>
+<button class="enter" type="button" data-goto="leborn">看全部 <span data-count-brand="leborn"></span> 件 ↗</button></div>
+</div>
+<button class="brand-kv" type="button" data-goto="leborn" aria-label="LE BORN 全系列（橫式），進入 LE BORN 頁">
+<img src="assets/home-01.webp" alt="LE BORN 全系列（橫式）" width="1600" height="900" fetchpriority="high" decoding="async">
+</button>
+<div class="wrap">
+<div class="featured">
+<button class="feat" type="button" data-goto="leborn" data-series="all">
+<span class="frame"><img src="assets/home-02.webp" alt="LE BORN 全系列" width="1600" height="2844" loading="lazy" decoding="async"></span>
+<span class="cap"><span class="meta">LE BORN</span>
+<span class="t">全系列 ↗</span></span>
+</button>
+<button class="feat" type="button" data-goto="leborn" data-series="基礎洗護系列">
+<span class="frame"><img src="assets/home-03.webp" alt="LE BORN 基礎洗護系列" width="1600" height="2844" loading="lazy" decoding="async"></span>
+<span class="cap"><span class="meta">LE BORN</span>
+<span class="t">基礎洗護系列 ↗</span></span>
+</button>
+<button class="feat" type="button" data-goto="leborn" data-series="專業養護系列">
+<span class="frame"><img src="assets/home-04.webp" alt="LE BORN 專業養護系列" width="1600" height="2844" loading="lazy" decoding="async"></span>
+<span class="cap"><span class="meta">LE BORN</span>
+<span class="t">專業養護系列 ↗</span></span>
+</button>
+<button class="feat" type="button" data-goto="leborn" data-series="肌膚洗護系列">
+<span class="frame"><img src="assets/home-05.webp" alt="LE BORN 肌膚洗護系列" width="1600" height="2844" loading="lazy" decoding="async"></span>
+<span class="cap"><span class="meta">LE BORN</span>
+<span class="t">肌膚洗護系列 ↗</span></span>
+</button>
+</div>
+</div>
+</section>
+
+<section class="brand-block" aria-label="Neogence 精選作品">
+<div class="wrap">
+<div class="sec-rule"><span class="no">02</span><span class="eyebrow">Neogence — Selected Works</span></div>
+<div class="brand-block-head"><h2>Neogence</h2>
+<button class="enter" type="button" data-goto="neogence">看全部 <span data-count-brand="neogence"></span> 件 ↗</button></div>
+</div>
+<button class="brand-kv" type="button" data-goto="neogence" aria-label="Neogence FORMULA ONE 全系列（橫式），進入 Neogence 頁">
+<img src="assets/home-06.webp" alt="Neogence FORMULA ONE 全系列（橫式）" width="1600" height="900" loading="lazy" decoding="async">
+</button>
+<div class="wrap">
+<div class="featured">
+<button class="feat" type="button" data-goto="neogence" data-series="ACID多酸拋光系列">
+<span class="frame"><img src="assets/home-07.webp" alt="Neogence ACID多酸拋光系列" width="1600" height="2844" loading="lazy" decoding="async"></span>
+<span class="cap"><span class="meta">Neogence</span>
+<span class="t">ACID多酸拋光系列 ↗</span></span>
+</button>
+<button class="feat" type="button" data-goto="neogence" data-series="A醇逆時新生系列">
+<span class="frame"><img src="assets/home-08.webp" alt="Neogence A醇逆時新生系列" width="1600" height="2844" loading="lazy" decoding="async"></span>
+<span class="cap"><span class="meta">Neogence</span>
+<span class="t">A醇逆時新生系列 ↗</span></span>
+</button>
+<button class="feat" type="button" data-goto="neogence" data-series="PDRN立體水光系列">
+<span class="frame"><img src="assets/home-09.webp" alt="Neogence PDRN立體水光系列" width="1600" height="2844" loading="lazy" decoding="async"></span>
+<span class="cap"><span class="meta">Neogence</span>
+<span class="t">PDRN立體水光系列 ↗</span></span>
+</button>
+<button class="feat" type="button" data-goto="neogence" data-series="賦活奇肌抗老系列">
+<span class="frame"><img src="assets/home-10.webp" alt="Neogence 賦活奇肌抗老系列" width="1600" height="2844" loading="lazy" decoding="async"></span>
+<span class="cap"><span class="meta">Neogence</span>
+<span class="t">賦活奇肌抗老系列 ↗</span></span>
+</button>
+</div>
+</div>
+</section>
+
+<section class="brand-block" aria-label="gozo 精選作品">
+<div class="wrap">
+<div class="sec-rule"><span class="no">03</span><span class="eyebrow">gozo — Selected Works</span></div>
+<div class="brand-block-head"><h2>gozo</h2>
+<button class="enter" type="button" data-goto="gozo">看全部 <span data-count-brand="gozo"></span> 件 ↗</button></div>
+</div>
+<button class="brand-kv" type="button" data-goto="gozo" aria-label="gozo 19冬 WILD GARDEN（橫式），進入 gozo 頁">
+<img src="assets/home-11.webp" alt="gozo 19冬 WILD GARDEN（橫式）" width="1600" height="1200" loading="lazy" decoding="async">
+</button>
+<div class="wrap">
+<div class="featured ratio-square no-cap">
+<button class="feat" type="button" data-goto="gozo" data-cat="social" data-file="231-gozo-social.webp">
+<span class="frame"><img src="assets/home-12.webp" alt="gozo NEW YEAR SALE 跨年檔期" width="1600" height="1600" loading="lazy" decoding="async"></span>
+</button>
+<button class="feat" type="button" data-goto="gozo" data-cat="social" data-file="230-gozo-social.webp">
+<span class="frame"><img src="assets/home-13.webp" alt="gozo AUTUMN &amp; WINTER COLLECTION 秋冬新品" width="1040" height="1040" loading="lazy" decoding="async"></span>
+</button>
+<button class="feat" type="button" data-goto="gozo" data-cat="social" data-file="225-gozo-social.webp">
+<span class="frame"><img src="assets/home-14.webp" alt="gozo 保暖時尚穿搭術" width="1040" height="1040" loading="lazy" decoding="async"></span>
+</button>
+<button class="feat" type="button" data-goto="gozo" data-cat="social" data-file="222-gozo-social.webp">
+<span class="frame"><img src="assets/home-15.webp" alt="gozo 拼接 V.S. 撞色" width="1040" height="1040" loading="lazy" decoding="async"></span>
+</button>
+</div>
+</div>
+</section>
+
+<div class="dark">
+<div class="wrap">
+<div class="dark-grid">
+<div>
+<p class="eyebrow">Capabilities</p>
+<h2 style="margin-top:18px">一套系統，<br>走完所有通路</h2>
+<p class="lede">從包裝、系列 KV、產品銷售頁到零售陳列與拍攝美術指導，獨立建立並守住整套品牌視覺系統——貨架上看到的，和螢幕上看到的，是同一個品牌。</p>
+<p class="big-no">10+<small>Years of Brand &amp; E-commerce Design</small></p>
+</div>
+<ol class="caps">
+<li><div class="cap"><span class="n">01</span><span><h3>系列 KV<span class="en">Key Visual</span></h3><p>系列與新品上市的主視覺，訂定整波溝通的視覺基調。</p></span></div></li>
+<li><div class="cap"><span class="n">02</span><span><h3>產品銷售頁<span class="en">Product Page</span></h3><p>長圖銷售頁的資訊層級與節奏，從首屏主張到成分說明。</p></span></div></li>
+<li><div class="cap"><span class="n">03</span><span><h3>包裝<span class="en">Packaging</span></h3><p>紙盒包裝與零售櫃位陳列，讓產品在貨架上被一眼認出。</p></span></div></li>
+<li><div class="cap"><span class="n">04</span><span><h3>社群<span class="en">Social</span></h3><p>社群版位延續系列視覺，適應滑動閱讀的節奏。</p></span></div></li>
+<li><div class="cap"><span class="n">05</span><span><h3>EC 電商與銷售頁<span class="en">E-commerce</span></h3><p>EC 全通路檔期 Banner 與活動銷售頁，維持促銷檔期與品牌調性之間的平衡。</p></span></div></li>
+</ol>
+</div>
+</div>
+</div>
+
+</div>
+
+<!-- ================= 品牌頁（JS 產生內容：系列分組／品項篩選） ================= -->
+<div class="page" id="page-leborn"><div class="wrap" data-brand-page="leborn"></div></div>
+<div class="page" id="page-neogence"><div class="wrap" data-brand-page="neogence"></div></div>
+<div class="page" id="page-gozo"><div class="wrap" data-brand-page="gozo"></div></div>
+<div class="page" id="page-outsource"><div class="wrap" data-brand-page="outsource"></div></div>
+
+<!-- ================= 關於 ================= -->
+<div class="page" id="page-about">
+<div class="wrap">
+<div class="page-head">
+<div class="sec-rule"><span class="no">04</span><span class="eyebrow">About &amp; Contact</span></div>
+<div class="sec-title-row"><h2>About</h2>
+<p class="sec-note">10 年以上品牌與電商視覺設計，從包裝、系列 KV、產品銷售頁到零售陳列與拍攝美術指導。</p></div>
+</div>
+<div class="about-bio">
+<p class="eyebrow">Biography</p>
+<p class="hero-intro">我是擁有 10 年以上經驗的品牌與電商視覺設計師，作品橫跨美妝保養、時尚電商、寵物、甜點與醫美產業。在 Neogence 從包裝設計、新品 KV、產品銷售頁到 EC 全通路視覺全程包辦，並主導新品牌 LE BORN 視覺系統建立；亦負責 gozo 季節主視覺與電商檔期，並接案協助多個品牌完成銷售頁與社群素材。近年結合 AI 輔助設計流程，提升產出效率與創意探索，讓品牌視覺兼顧美感、一致性與銷售節奏。</p>
+<p class="hero-intro-en" lang="en">I am a brand and e-commerce visual designer with over 10 years of experience across beauty and skincare, fashion e-commerce, pet, dessert, and medical aesthetics. At Neogence, I handled everything end to end, from packaging design and product key visuals to sales pages and full-channel EC visuals, and led the visual system for the new brand LE BORN. I also created seasonal key visuals and e-commerce campaigns for gozo, and have helped various brands with sales pages and social assets on a freelance basis. In recent years, I have integrated AI-assisted workflows into my design process to improve efficiency and creative exploration, balancing aesthetics, consistency, and sales rhythm.</p>
+</div>
+<div class="about-grid">
+<div>
+<p class="lede" style="margin-top:0">獨立建立並守住整套品牌視覺系統，讓品牌從貨架到螢幕維持同一個樣子。作品橫跨美妝保養、零售通路與時尚電商，包含主導新品牌 LE BORN 的完整視覺、Neogence EC 全通路視覺，以及 gozo 時尚電商主視覺與檔期設計。</p>
+</div>
+<ol class="timeline">
+<li><span class="yr">2013–2016</span><span>美妝與美容產業設計</span></li>
+<li><span class="yr">2016–2017</span><span>英國語言學校</span></li>
+<li><span class="yr">2017–2020</span><span>零售與時尚電商視覺（gozo）</span></li>
+<li><span class="yr">接案期間</span><span>自由接案設計外包</span></li>
+<li><span class="yr">2021/10–2026</span><span>Neogence 視覺設計師、主導 LE BORN</span></li>
+</ol>
+</div>
+<div class="contact">
+<div>
+<span class="big">Contact</span>
+<ul class="contact-list">
+<li><span class="k">Email</span><a href="mailto:brodylinstudio@gmail.com">brodylinstudio@gmail.com</a></li>
+<li><span class="k">Phone</span><a href="tel:+886912428109">+886 912 428 109</a></li>
+</ul>
+</div>
+<span class="small">Brody — Portfolio · Taipei</span>
+</div>
+</div>
+</div>
+</main>
+
+<footer class="site-foot">
+<div class="wrap">
+<span>Brody — Brand &amp; E-commerce Visual Designer</span>
+<span class="foot-contact"><a href="mailto:brodylinstudio@gmail.com">brodylinstudio@gmail.com</a><a href="tel:+886912428109">+886 912 428 109</a></span>
+<span><span data-total-count>259</span> Works · Taipei, Taiwan</span>
+</div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
+<div class="lb-head">
+<div class="lb-meta" id="lbMeta">
+<div class="lb-title" id="lbTitle"></div>
+<div class="lb-sub" id="lbSub"></div>
+</div>
+<button class="lb-btn" id="lbClose" aria-label="關閉大圖">×</button>
+</div>
+<div class="lb-stage">
+<button class="lb-btn lb-nav" id="lbPrev" aria-label="上一張">‹</button>
+<div class="lb-scroll" id="lbScroll"><img id="lbImg" alt="" decoding="async"></div>
+<button class="lb-btn lb-nav" id="lbNext" aria-label="下一張">›</button>
+</div>
+<div class="lb-foot">
+<span id="lbIndex"></span>
+<span class="lb-hint" id="lbHint"></span>
+<button class="lb-zoom" id="lbZoom" type="button" hidden>放大捲動看細節</button>
+</div>
+</div>
+
+<script>
+var CATS = [
+{ id:"kv", label:"KV", en:"Key Visual"},
+{ id:"product", label:"產品銷售頁", en:"Product Page"},
+{ id:"social", label:"社群", en:"Social"},
+{ id:"ecommerce", label:"EC電商", en:"E-commerce"},
+{ id:"ecsales", label:"EC銷售頁", en:"EC Sales Page"},
+{ id:"print", label:"平面設計", en:"Print"},
+{ id:"web", label:"網頁設計", en:"Web Design"}
+];
+var BRANDS = [
+{ id:"leborn", no:"01", label:"LE BORN", en:"LE BORN",
+note:"主導新品牌視覺系統建立，從風格訂定、包裝設計、系列 KV 到產品銷售頁與零售陳列，打造一致且具辨識度的品牌體驗。"},
+{ id:"neogence", no:"02", label:"Neogence", en:"Neogence",
+note:"從包裝設計、新品 KV、產品銷售頁到 EC 全通路檔期與社群廣告，全程一手包辦，維持跨平台一致的品牌形象與銷售節奏。"},
+{ id:"gozo", no:"03", label:"gozo", en:"gozo",
+note:"操刀季節主視覺、社群內容與電商檔期設計，以鮮明色彩與版面節奏，強化品牌的年輕活力與市場辨識度。"},
+{ id:"outsource", no:"04", label:"外包接案", en:"Freelance",
+note:"跨足美妝保養、寵物、甜點與醫美等產業，依各品牌定位量身打造產品銷售頁、社群素材與官網視覺設計。"}
+];
+var WORKS = [
+{order:27,cat:"kv",brandId:"leborn",series:"基礎洗護系列",context:"基礎洗護系列",file:"027-leborn-kv.webp",title:"基礎洗護系列KV",w:1600,h:900},
+{order:12,cat:"kv",brandId:"leborn",series:"基礎洗護系列",context:"基礎洗護系列・海鹽頭皮淨化霜",file:"012-leborn-kv.webp",title:"海鹽頭皮淨化霜KV",w:1600,h:900},
+{order:16,cat:"product",brandId:"leborn",series:"基礎洗護系列",context:"基礎洗護系列・海鹽頭皮淨化霜",file:"016-leborn-page.webp",title:"海鹽頭皮淨化霜",w:750,h:9750},
+{order:17,cat:"kv",brandId:"leborn",series:"基礎洗護系列",context:"基礎洗護系列・淨化洗髮露",file:"017-leborn-kv.webp",title:"淨化洗髮露KV",w:1600,h:900},
+{order:21,cat:"product",brandId:"leborn",series:"基礎洗護系列",context:"基礎洗護系列・淨化洗髮露",file:"021-leborn-page.webp",title:"淨化洗髮露",w:750,h:9750},
+{order:22,cat:"kv",brandId:"leborn",series:"基礎洗護系列",context:"基礎洗護系列・保濕潤髮乳",file:"022-leborn-kv.webp",title:"保濕潤髮乳KV",w:1600,h:900},
+{order:26,cat:"product",brandId:"leborn",series:"基礎洗護系列",context:"基礎洗護系列・保濕潤髮乳",file:"026-leborn-page.webp",title:"保濕潤髮乳",w:750,h:9750},
+{order:39,cat:"kv",brandId:"leborn",series:"專業養護系列",context:"專業養護系列",file:"039-leborn-kv.webp",title:"專業養護系列KV",w:1600,h:900},
+{order:29,cat:"kv",brandId:"leborn",series:"專業養護系列",context:"專業養護系列・護色洗髮露",file:"029-leborn-kv.webp",title:"護色洗髮露KV",w:1600,h:900},
+{order:33,cat:"product",brandId:"leborn",series:"專業養護系列",context:"專業養護系列・護色洗髮露",file:"033-leborn-page.webp",title:"護色洗髮露",w:750,h:9750},
+{order:34,cat:"kv",brandId:"leborn",series:"專業養護系列",context:"專業養護系列・髮芯修護精華",file:"034-leborn-kv.webp",title:"髮芯修護精華KV",w:1600,h:900},
+{order:38,cat:"product",brandId:"leborn",series:"專業養護系列",context:"專業養護系列・髮芯修護精華",file:"038-leborn-page.webp",title:"髮芯修護精華",w:750,h:9750},
+{order:61,cat:"kv",brandId:"leborn",series:"肌膚洗護系列",context:"肌膚洗護系列",file:"061-leborn-kv.webp",title:"肌膚洗護系列KV",w:1600,h:900},
+{order:41,cat:"kv",brandId:"leborn",series:"肌膚洗護系列",context:"肌膚洗護系列・癒創木絨花沐浴露",file:"041-leborn-kv.webp",title:"癒創木絨花沐浴露KV",w:1600,h:900},
+{order:45,cat:"product",brandId:"leborn",series:"肌膚洗護系列",context:"肌膚洗護系列・癒創木絨花沐浴露",file:"045-leborn-page.webp",title:"癒創木絨花沐浴露",w:750,h:7500},
+{order:46,cat:"kv",brandId:"leborn",series:"肌膚洗護系列",context:"肌膚洗護系列・蒼松木蘭潔手露",file:"046-leborn-kv.webp",title:"蒼松木蘭潔手露KV",w:1600,h:900},
+{order:50,cat:"product",brandId:"leborn",series:"肌膚洗護系列",context:"肌膚洗護系列・蒼松木蘭潔手露",file:"050-leborn-page.webp",title:"蒼松木蘭潔手露",w:750,h:7500},
+{order:51,cat:"kv",brandId:"leborn",series:"肌膚洗護系列",context:"肌膚洗護系列・蔚藍海洋護手霜",file:"051-leborn-kv.webp",title:"蔚藍海洋護手霜KV",w:1600,h:900},
+{order:55,cat:"product",brandId:"leborn",series:"肌膚洗護系列",context:"肌膚洗護系列・蔚藍海洋護手霜",file:"055-leborn-page.webp",title:"蔚藍海洋護手霜",w:750,h:9000},
+{order:56,cat:"kv",brandId:"leborn",series:"肌膚洗護系列",context:"肌膚洗護系列・靜謐森林護手霜",file:"056-leborn-kv.webp",title:"靜謐森林護手霜KV",w:1600,h:900},
+{order:60,cat:"product",brandId:"leborn",series:"肌膚洗護系列",context:"肌膚洗護系列・靜謐森林護手霜",file:"060-leborn-page.webp",title:"靜謐森林護手霜",w:750,h:9000},
+{order:63,cat:"kv",brandId:"leborn",series:"肌膚洗護系列",context:"肌膚洗護系列",file:"063-leborn-kv.webp",title:"護手霜KV",w:1600,h:900},
+{order:65,cat:"ecsales",brandId:"neogence",series:"EC銷售頁",context:"EC銷售頁",file:"065-neogence-page.webp",title:"1111超前部署",w:780,h:7488},
+{order:66,cat:"ecsales",brandId:"neogence",series:"EC銷售頁",context:"EC銷售頁",file:"066-neogence-page.webp",title:"1212年終盛典",w:900,h:9877},
+{order:67,cat:"ecsales",brandId:"neogence",series:"EC銷售頁",context:"EC銷售頁",file:"067-neogence-page.webp",title:"15週年感謝祭",w:780,h:6619},
+{order:68,cat:"ecsales",brandId:"neogence",series:"EC銷售頁",context:"EC銷售頁",file:"068-neogence-page.webp",title:"15週年活動頁",w:770,h:9464},
+{order:69,cat:"ecsales",brandId:"neogence",series:"EC銷售頁",context:"EC銷售頁",file:"069-neogence-page.webp",title:"15週年生日慶",w:780,h:8217},
+{order:70,cat:"ecsales",brandId:"neogence",series:"EC銷售頁",context:"EC銷售頁",file:"070-neogence-page.webp",title:"99購物節",w:640,h:6247},
+{order:71,cat:"ecsales",brandId:"neogence",series:"EC銷售頁",context:"EC銷售頁",file:"071-neogence-page.webp",title:"母親節",w:750,h:5650},
+{order:72,cat:"ecommerce",brandId:"neogence",series:"EC電商",context:"EC電商",file:"072-neogence-ec.webp",title:"EC電商 Banner 01",w:1000,h:450},
+{order:73,cat:"ecommerce",brandId:"neogence",series:"EC電商",context:"EC電商",file:"073-neogence-ec.webp",title:"EC電商 Banner 02",w:1000,h:450},
+{order:74,cat:"ecommerce",brandId:"neogence",series:"EC電商",context:"EC電商",file:"074-neogence-ec.webp",title:"EC電商 Banner 03",w:1440,h:585},
+{order:75,cat:"ecommerce",brandId:"neogence",series:"EC電商",context:"EC電商",file:"075-neogence-ec.webp",title:"EC電商 Banner 04",w:1440,h:585},
+{order:76,cat:"ecommerce",brandId:"neogence",series:"EC電商",context:"EC電商",file:"076-neogence-ec.webp",title:"EC電商 Banner 05",w:1440,h:585},
+{order:77,cat:"ecommerce",brandId:"neogence",series:"EC電商",context:"EC電商",file:"077-neogence-ec.webp",title:"EC電商 Banner 06",w:1440,h:585},
+{order:78,cat:"ecommerce",brandId:"neogence",series:"EC電商",context:"EC電商",file:"078-neogence-ec.webp",title:"EC電商 Banner 07",w:1440,h:585},
+{order:79,cat:"ecommerce",brandId:"neogence",series:"EC電商",context:"EC電商",file:"079-neogence-ec.webp",title:"EC電商 Banner 08",w:1440,h:585},
+{order:80,cat:"ecommerce",brandId:"neogence",series:"EC電商",context:"EC電商",file:"080-neogence-ec.webp",title:"EC電商 Banner 09",w:1440,h:585},
+{order:81,cat:"ecommerce",brandId:"neogence",series:"EC電商",context:"EC電商",file:"081-neogence-ec.webp",title:"EC電商 Banner 10",w:1440,h:585},
+{order:82,cat:"ecommerce",brandId:"neogence",series:"EC電商",context:"EC電商",file:"082-neogence-ec.webp",title:"EC電商 Banner 11",w:1440,h:585},
+{order:83,cat:"ecommerce",brandId:"neogence",series:"EC電商",context:"EC電商",file:"083-neogence-ec.webp",title:"EC電商 Banner 12",w:1600,h:800},
+{order:84,cat:"kv",brandId:"neogence",series:"ACID多酸拋光系列",context:"ACID多酸拋光系列",file:"084-neogence-kv.webp",title:"ACID多酸拋光系列KV",w:1600,h:900},
+{order:86,cat:"product",brandId:"neogence",series:"ACID多酸拋光系列",context:"ACID多酸拋光系列",file:"086-neogence-page.webp",title:"15% 6酸拋光嫩膚精華",w:750,h:9000},
+{order:87,cat:"product",brandId:"neogence",series:"ACID多酸拋光系列",context:"ACID多酸拋光系列",file:"087-neogence-page.webp",title:"18% 6酸淨痘無瑕精華",w:750,h:8250},
+{order:88,cat:"product",brandId:"neogence",series:"ACID多酸拋光系列",context:"ACID多酸拋光系列",file:"088-neogence-page.webp",title:"2% 6酸抗菌控油潔顏露",w:750,h:8250},
+{order:89,cat:"product",brandId:"neogence",series:"ACID多酸拋光系列",context:"ACID多酸拋光系列",file:"089-neogence-page.webp",title:"20% 6酸高光零油精華",w:750,h:9000},
+{order:90,cat:"product",brandId:"neogence",series:"ACID多酸拋光系列",context:"ACID多酸拋光系列",file:"090-neogence-page.webp",title:"3% 6酸拋光舒緩凝乳",w:750,h:8250},
+{order:91,cat:"kv",brandId:"neogence",series:"A醇逆時新生系列",context:"A醇逆時新生系列",file:"091-neogence-kv.webp",title:"A醇逆時新生系列 KV",w:1600,h:900},
+{order:93,cat:"product",brandId:"neogence",series:"A醇逆時新生系列",context:"A醇逆時新生系列",file:"093-neogence-page.webp",title:"0.3%活膚保濕A醇精露",w:750,h:11250},
+{order:94,cat:"product",brandId:"neogence",series:"A醇逆時新生系列",context:"A醇逆時新生系列",file:"094-neogence-page.webp",title:"0.3%緊緻A醇身體乳",w:750,h:10500},
+{order:95,cat:"product",brandId:"neogence",series:"A醇逆時新生系列",context:"A醇逆時新生系列",file:"095-neogence-page.webp",title:"0.5%穩膚煥采A醇修護乳",w:750,h:11250},
+{order:96,cat:"product",brandId:"neogence",series:"A醇逆時新生系列",context:"A醇逆時新生系列",file:"096-neogence-page.webp",title:"1.8%超效逆時A醇精華",w:750,h:13500},
+{order:97,cat:"product",brandId:"neogence",series:"A醇逆時新生系列",context:"A醇逆時新生系列",file:"097-neogence-page.webp",title:"1%全效新生A醇精萃",w:750,h:12750},
+{order:98,cat:"product",brandId:"neogence",series:"A醇逆時新生系列",context:"A醇逆時新生系列",file:"098-neogence-page.webp",title:"1%極效撫紋A醇眼霜",w:750,h:11250},
+{order:99,cat:"kv",brandId:"neogence",series:"FORMULA ONE系列",context:"FORMULA ONE系列",file:"099-neogence-kv.webp",title:"10%多胜肽三波緊緻精華KV",w:1600,h:900},
+{order:100,cat:"kv",brandId:"neogence",series:"FORMULA ONE系列",context:"FORMULA ONE系列",file:"100-neogence-kv.webp",title:"10%穀胱甘肽青春精華KV",w:1600,h:900},
+{order:101,cat:"kv",brandId:"neogence",series:"FORMULA ONE系列",context:"FORMULA ONE系列",file:"101-neogence-kv.webp",title:"100%玻尿酸保濕原液KV",w:1600,h:900},
+{order:102,cat:"kv",brandId:"neogence",series:"FORMULA ONE系列",context:"FORMULA ONE系列",file:"102-neogence-kv.webp",title:"20%神經醯胺角鯊修護精華KV",w:1600,h:900},
+{order:103,cat:"kv",brandId:"neogence",series:"FORMULA ONE系列",context:"FORMULA ONE系列",file:"103-neogence-kv.webp",title:"22%超極光BCE彈力精華KV",w:1600,h:900},
+{order:104,cat:"kv",brandId:"neogence",series:"FORMULA ONE系列",context:"FORMULA ONE系列",file:"104-neogence-kv.webp",title:"FORMULA ONE全系列",w:1600,h:900},
+{order:106,cat:"product",brandId:"neogence",series:"FORMULA ONE系列",context:"FORMULA ONE系列",file:"106-neogence-page.webp",title:"10%多胜肽三波緊緻精華 (寶雅)",w:750,h:9000},
+{order:107,cat:"product",brandId:"neogence",series:"FORMULA ONE系列",context:"FORMULA ONE系列",file:"107-neogence-page.webp",title:"10%穀胱甘肽青春精華-(康是美)",w:750,h:9000},
+{order:108,cat:"product",brandId:"neogence",series:"FORMULA ONE系列",context:"FORMULA ONE系列",file:"108-neogence-page.webp",title:"100%玻尿酸保濕原液",w:750,h:10500},
+{order:109,cat:"product",brandId:"neogence",series:"FORMULA ONE系列",context:"FORMULA ONE系列",file:"109-neogence-page.webp",title:"20%神經醯胺角鯊修護精華",w:750,h:8250},
+{order:110,cat:"product",brandId:"neogence",series:"FORMULA ONE系列",context:"FORMULA ONE系列",file:"110-neogence-page.webp",title:"22%超極光BCE彈力精華",w:750,h:8250},
+{order:111,cat:"kv",brandId:"neogence",series:"PDRN立體水光系列",context:"PDRN立體水光系列",file:"111-neogence-kv.webp",title:"PDRN立體水光系列KV",w:1600,h:900},
+{order:113,cat:"product",brandId:"neogence",series:"PDRN立體水光系列",context:"PDRN立體水光系列",file:"113-neogence-page.webp",title:"PDRN立體水光彈力乳",w:750,h:8250},
+{order:114,cat:"product",brandId:"neogence",series:"PDRN立體水光系列",context:"PDRN立體水光系列",file:"114-neogence-page.webp",title:"PDRN立體水光童妍精華",w:750,h:8250},
+{order:115,cat:"kv",brandId:"neogence",series:"外泌體肌因面膜系列",context:"外泌體肌因面膜系列",file:"115-neogence-kv.webp",title:"外泌體肌因面膜系列 4款",w:1600,h:900},
+{order:125,cat:"product",brandId:"neogence",series:"外泌體肌因面膜系列",context:"外泌體肌因面膜系列",file:"125-neogence-page.webp",title:"外泌體亮白面膜",w:750,h:8250},
+{order:126,cat:"product",brandId:"neogence",series:"外泌體肌因面膜系列",context:"外泌體肌因面膜系列",file:"126-neogence-page.webp",title:"外泌體保濕面膜",w:750,h:8250},
+{order:127,cat:"kv",brandId:"neogence",series:"獨家",context:"獨家・5重舒緩淨顏卸妝膏",file:"127-neogence-kv.webp",title:"5重舒緩淨顏卸妝膏 KV",w:1600,h:900},
+{order:129,cat:"product",brandId:"neogence",series:"獨家",context:"獨家・5重舒緩淨顏卸妝膏",file:"129-neogence-page.webp",title:"5重舒緩淨顏卸妝膏",w:750,h:8250},
+{order:130,cat:"kv",brandId:"neogence",series:"獨家",context:"獨家・C15活氧亮白高效精華",file:"130-neogence-kv.webp",title:"C15活氧亮白高效精華KV",w:1600,h:900},
+{order:132,cat:"product",brandId:"neogence",series:"獨家",context:"獨家・C15活氧亮白高效精華",file:"132-neogence-page.webp",title:"C15活氧亮白高效精華",w:750,h:9000},
+{order:133,cat:"product",brandId:"neogence",series:"獨家",context:"獨家・外泌體超導水光精華乳",file:"133-neogence-work.webp",title:"外泌體超導水光精華乳",w:750,h:5250},
+{order:134,cat:"kv",brandId:"neogence",series:"獨家",context:"獨家・玫瑰PDRN水光精華",file:"134-neogence-kv.webp",title:"玫瑰PDRN水光精華KV",w:1600,h:900},
+{order:136,cat:"product",brandId:"neogence",series:"獨家",context:"獨家・玫瑰PDRN水光精華",file:"136-neogence-page.webp",title:"玫瑰PDRN水光精華",w:750,h:9000},
+{order:137,cat:"kv",brandId:"neogence",series:"獨家",context:"獨家・超爆水保濕精華水",file:"137-neogence-kv.webp",title:"超爆水保濕精華水KV",w:1600,h:900},
+{order:139,cat:"product",brandId:"neogence",series:"獨家",context:"獨家・超爆水保濕精華水",file:"139-neogence-page.webp",title:"超爆水保濕精華水",w:750,h:8250},
+{order:140,cat:"kv",brandId:"neogence",series:"獨家",context:"獨家・超爆水清爽保濕乳",file:"140-neogence-kv.webp",title:"超爆水清爽保濕乳KV",w:1600,h:900},
+{order:142,cat:"product",brandId:"neogence",series:"獨家",context:"獨家・超爆水清爽保濕乳",file:"142-neogence-page.webp",title:"超爆水清爽保濕乳",w:750,h:8250},
+{order:143,cat:"kv",brandId:"neogence",series:"獨家",context:"獨家・超維CE緊緻修護精華",file:"143-neogence-kv.webp",title:"超維CE緊緻修護精華KV",w:1600,h:900},
+{order:145,cat:"product",brandId:"neogence",series:"獨家",context:"獨家・超維CE緊緻修護精華",file:"145-neogence-page.webp",title:"超維CE緊緻修護精華",w:750,h:8250},
+{order:146,cat:"kv",brandId:"neogence",series:"獨家",context:"獨家・鑽白．爆水防曬凝乳",file:"146-neogence-kv.webp",title:"鑽白．爆水防曬凝乳 KV",w:1600,h:900},
+{order:148,cat:"product",brandId:"neogence",series:"獨家",context:"獨家・鑽白．爆水防曬凝乳",file:"148-neogence-page.webp",title:"鑽白．爆水防曬凝乳",w:750,h:6000},
+{order:149,cat:"product",brandId:"neogence",series:"獨家",context:"獨家・麗珠光激活彈潤精華乳",file:"149-neogence-work.webp",title:"麗珠光激活彈潤精華乳",w:750,h:5250},
+{order:150,cat:"kv",brandId:"neogence",series:"花‧美肌面膜系列",context:"花‧美肌面膜系列",file:"150-neogence-kv.webp",title:"花‧美肌面膜系列 KV",w:1600,h:900},
+{order:158,cat:"product",brandId:"neogence",series:"花‧美肌面膜系列",context:"花‧美肌面膜系列",file:"158-neogence-page.webp",title:"花‧美肌面膜系列 產品頁",w:750,h:5250},
+{order:159,cat:"kv",brandId:"neogence",series:"賦活奇肌抗老系列",context:"賦活奇肌抗老系列",file:"159-neogence-kv.webp",title:"賦活奇肌抗老系列 KV",w:1600,h:900},
+{order:161,cat:"product",brandId:"neogence",series:"賦活奇肌抗老系列",context:"賦活奇肌抗老系列",file:"161-neogence-page.webp",title:"賦活奇肌前導精露",w:750,h:9000},
+{order:162,cat:"product",brandId:"neogence",series:"賦活奇肌抗老系列",context:"賦活奇肌抗老系列",file:"162-neogence-page.webp",title:"賦活奇肌撫紋霜",w:750,h:9000},
+{order:163,cat:"product",brandId:"neogence",series:"賦活奇肌抗老系列",context:"賦活奇肌抗老系列",file:"163-neogence-page.webp",title:"賦活奇肌緊緻眼霜",w:750,h:9000},
+{order:164,cat:"product",brandId:"neogence",series:"賦活奇肌抗老系列",context:"賦活奇肌抗老系列",file:"164-neogence-page.webp",title:"賦活奇肌膠原精華",w:750,h:9750},
+{order:165,cat:"kv",brandId:"neogence",series:"青春雙星 (A醇+RE)",context:"青春雙星 (A醇+RE)",file:"165-neogence-kv.webp",title:"青春雙星 KV",w:1600,h:900},
+{order:167,cat:"ecommerce",brandId:"gozo",series:"EC電商",context:"EC電商・0617-來些趣味，一掃沉悶，印花T來襲!!",file:"167-gozo-ec.webp",title:"來些趣味，一掃沉悶，印花T來襲!!",w:1600,h:480},
+{order:168,cat:"ecommerce",brandId:"gozo",series:"EC電商",context:"EC電商・0624-格紋控 出列！",file:"168-gozo-ec.webp",title:"格紋控 出列！",w:1600,h:480},
+{order:169,cat:"ecommerce",brandId:"gozo",series:"EC電商",context:"EC電商・0627-限時特價",file:"169-gozo-ec.webp",title:"限時特價",w:1600,h:480},
+{order:170,cat:"ecommerce",brandId:"gozo",series:"EC電商",context:"EC電商・0709-每到夏天我要去海邊",file:"170-gozo-ec.webp",title:"每到夏天我要去海邊",w:1600,h:480},
+{order:171,cat:"ecommerce",brandId:"gozo",series:"EC電商",context:"EC電商・0718-春夏新品",file:"171-gozo-ec.webp",title:"春夏新品",w:1600,h:480},
+{order:172,cat:"ecommerce",brandId:"gozo",series:"EC電商",context:"EC電商・0722-春夏新品",file:"172-gozo-ec.webp",title:"春夏新品",w:1600,h:480},
+{order:173,cat:"ecommerce",brandId:"gozo",series:"EC電商",context:"EC電商・0723-crazy for denim",file:"173-gozo-ec.webp",title:"crazy for denim",w:1600,h:480},
+{order:174,cat:"ecommerce",brandId:"gozo",series:"EC電商",context:"EC電商・0730-浪漫七夕",file:"174-gozo-ec.webp",title:"浪漫七夕",w:1600,h:600},
+{order:175,cat:"ecommerce",brandId:"gozo",series:"EC電商",context:"EC電商・0812-春夏商品",file:"175-gozo-ec.webp",title:"春夏商品",w:1600,h:480},
+{order:176,cat:"ecommerce",brandId:"gozo",series:"EC電商",context:"EC電商・0820-全館滿千折百",file:"176-gozo-ec.webp",title:"全館滿千折百",w:1600,h:480},
+{order:177,cat:"ecommerce",brandId:"gozo",series:"EC電商",context:"EC電商・0823-春夏精選",file:"177-gozo-ec.webp",title:"春夏精選",w:1600,h:480},
+{order:178,cat:"ecommerce",brandId:"gozo",series:"EC電商",context:"EC電商・0903-經典不敗，大勢條紋穿搭",file:"178-gozo-ec.webp",title:"經典不敗，大勢條紋穿搭",w:1600,h:1200},
+{order:179,cat:"ecommerce",brandId:"gozo",series:"EC電商",context:"EC電商・0910-中秋連假限定",file:"179-gozo-ec.webp",title:"中秋連假限定",w:1600,h:480},
+{order:180,cat:"ecommerce",brandId:"gozo",series:"EC電商",context:"EC電商・1005-19th周年慶",file:"180-gozo-ec.webp",title:"19th周年慶",w:1600,h:480},
+{order:181,cat:"ecommerce",brandId:"gozo",series:"EC電商",context:"EC電商・1106-1111",file:"181-gozo-ec.webp",title:"1111",w:1600,h:480},
+{order:182,cat:"ecommerce",brandId:"gozo",series:"EC電商",context:"EC電商・1108-1111網路限定",file:"182-gozo-ec.webp",title:"1111網路限定",w:1600,h:600},
+{order:183,cat:"ecommerce",brandId:"gozo",series:"EC電商",context:"EC電商・1112-秋冬全面8折",file:"183-gozo-ec.webp",title:"秋冬全面8折",w:1600,h:480},
+{order:184,cat:"ecommerce",brandId:"gozo",series:"EC電商",context:"EC電商・1119-低溫特報",file:"184-gozo-ec.webp",title:"低溫特報",w:1600,h:480},
+{order:185,cat:"ecommerce",brandId:"gozo",series:"EC電商",context:"EC電商・1119-拼接V.S.撞色",file:"185-gozo-ec.webp",title:"拼接V.S.撞色",w:1600,h:1200},
+{order:186,cat:"ecommerce",brandId:"gozo",series:"EC電商",context:"EC電商・1128-寒流來襲",file:"186-gozo-ec.webp",title:"寒流來襲",w:1600,h:480},
+{order:187,cat:"ecommerce",brandId:"gozo",series:"EC電商",context:"EC電商・1203-秋冬新品",file:"187-gozo-ec.webp",title:"秋冬新品",w:1600,h:480},
+{order:188,cat:"ecommerce",brandId:"gozo",series:"EC電商",context:"EC電商・1204-羽絨V.S.羊毛",file:"188-gozo-ec.webp",title:"羽絨V.S.羊毛",w:1600,h:1200},
+{order:189,cat:"ecommerce",brandId:"gozo",series:"EC電商",context:"EC電商・1206-雙12年終盛典",file:"189-gozo-ec.webp",title:"雙12年終盛典",w:1600,h:480},
+{order:190,cat:"ecommerce",brandId:"gozo",series:"EC電商",context:"EC電商・1212-秋冬新品",file:"190-gozo-ec.webp",title:"秋冬新品",w:1600,h:480},
+{order:191,cat:"ecommerce",brandId:"gozo",series:"EC電商",context:"EC電商・1225-跨年狂歡趣!",file:"191-gozo-ec.webp",title:"跨年狂歡趣!",w:1600,h:480},
+{order:192,cat:"kv",brandId:"gozo",series:"19冬",context:"19冬",file:"192-gozo-kv.webp",title:"19冬主視覺 1",w:1600,h:1200},
+{order:193,cat:"kv",brandId:"gozo",series:"19冬",context:"19冬",file:"193-gozo-kv.webp",title:"19冬主視覺 2",w:1600,h:1200},
+{order:194,cat:"kv",brandId:"gozo",series:"19冬",context:"19冬",file:"194-gozo-kv.webp",title:"19冬主視覺 3",w:1600,h:1200},
+{order:195,cat:"kv",brandId:"gozo",series:"19冬",context:"19冬",file:"195-gozo-kv.webp",title:"19冬主視覺 4",w:1600,h:1200},
+{order:196,cat:"kv",brandId:"gozo",series:"19冬",context:"19冬",file:"196-gozo-kv.webp",title:"19冬主視覺 6",w:1600,h:1200},
+{order:197,cat:"kv",brandId:"gozo",series:"19春",context:"19春",file:"197-gozo-kv.webp",title:"19春主視覺 1",w:1600,h:1200},
+{order:198,cat:"kv",brandId:"gozo",series:"19春",context:"19春",file:"198-gozo-kv.webp",title:"19春主視覺 2",w:1600,h:1200},
+{order:199,cat:"kv",brandId:"gozo",series:"19春",context:"19春",file:"199-gozo-kv.webp",title:"19春主視覺 3",w:1600,h:1200},
+{order:200,cat:"kv",brandId:"gozo",series:"19春",context:"19春",file:"200-gozo-kv.webp",title:"19春主視覺 4",w:1600,h:1200},
+{order:201,cat:"kv",brandId:"gozo",series:"19春",context:"19春",file:"201-gozo-kv.webp",title:"19春主視覺 5",w:1600,h:1200},
+{order:202,cat:"kv",brandId:"gozo",series:"19春夏",context:"19春夏",file:"202-gozo-kv.webp",title:"19春夏主視覺 1",w:1600,h:1200},
+{order:203,cat:"kv",brandId:"gozo",series:"19春夏",context:"19春夏",file:"203-gozo-kv.webp",title:"19春夏主視覺 2",w:1600,h:1200},
+{order:204,cat:"kv",brandId:"gozo",series:"19春夏",context:"19春夏",file:"204-gozo-kv.webp",title:"19春夏主視覺 3",w:1600,h:1200},
+{order:205,cat:"kv",brandId:"gozo",series:"19春夏",context:"19春夏",file:"205-gozo-kv.webp",title:"19春夏主視覺 4",w:1600,h:1200},
+{order:206,cat:"social",brandId:"gozo",series:"社群",context:"社群・02-週二限定價",file:"206-gozo-social.webp",title:"02-週二限定價",w:1600,h:1600},
+{order:207,cat:"social",brandId:"gozo",series:"社群",context:"社群・0718-春夏新品",file:"207-gozo-social.webp",title:"春夏新品",w:1040,h:1040},
+{order:208,cat:"social",brandId:"gozo",series:"社群",context:"社群・0722-春夏新品",file:"208-gozo-social.webp",title:"春夏新品",w:1040,h:1040},
+{order:209,cat:"social",brandId:"gozo",series:"社群",context:"社群・0723-crazy for denim",file:"209-gozo-social.webp",title:"crazy for denim",w:1040,h:1040},
+{order:210,cat:"social",brandId:"gozo",series:"社群",context:"社群・0730-浪漫七夕",file:"210-gozo-social.webp",title:"浪漫七夕",w:1040,h:1040},
+{order:211,cat:"social",brandId:"gozo",series:"社群",context:"社群・0812-春夏商品",file:"211-gozo-social.webp",title:"春夏商品",w:1040,h:1040},
+{order:212,cat:"social",brandId:"gozo",series:"社群",context:"社群・0820-全館滿千折百",file:"212-gozo-social.webp",title:"全館滿千折百",w:1040,h:1040},
+{order:213,cat:"social",brandId:"gozo",series:"社群",context:"社群・0820-跌倒愛麗絲系列趣味印花",file:"213-gozo-social.webp",title:"跌倒愛麗絲系列趣味印花",w:1040,h:1040},
+{order:214,cat:"social",brandId:"gozo",series:"社群",context:"社群・0823-春夏精選",file:"214-gozo-social.webp",title:"春夏精選",w:1040,h:1040},
+{order:215,cat:"social",brandId:"gozo",series:"社群",context:"社群・0903-經典不敗，大勢條紋穿搭",file:"215-gozo-social.webp",title:"經典不敗，大勢條紋穿搭",w:1040,h:1040},
+{order:216,cat:"social",brandId:"gozo",series:"社群",context:"社群・0910-中秋連假限定",file:"216-gozo-social.webp",title:"中秋連假限定",w:1040,h:1040},
+{order:217,cat:"social",brandId:"gozo",series:"社群",context:"社群・1005-19th周年慶",file:"217-gozo-social.webp",title:"19th周年慶",w:1600,h:1600},
+{order:218,cat:"social",brandId:"gozo",series:"社群",context:"社群・1106-1111",file:"218-gozo-social.webp",title:"1111",w:1600,h:1600},
+{order:219,cat:"social",brandId:"gozo",series:"社群",context:"社群・1108-1111網路限定",file:"219-gozo-social.webp",title:"1111網路限定",w:1600,h:1600},
+{order:220,cat:"social",brandId:"gozo",series:"社群",context:"社群・1112-秋冬全面8折",file:"220-gozo-social.webp",title:"秋冬全面8折",w:1040,h:1040},
+{order:221,cat:"social",brandId:"gozo",series:"社群",context:"社群・1119-低溫特報",file:"221-gozo-social.webp",title:"低溫特報",w:1040,h:1040},
+{order:222,cat:"social",brandId:"gozo",series:"社群",context:"社群・1119-拼接V.S.撞色",file:"222-gozo-social.webp",title:"拼接V.S.撞色",w:1040,h:1040},
+{order:223,cat:"social",brandId:"gozo",series:"社群",context:"社群・1128-寒流來襲",file:"223-gozo-social.webp",title:"寒流來襲",w:1040,h:1040},
+{order:224,cat:"social",brandId:"gozo",series:"社群",context:"社群・1203-秋冬新品",file:"224-gozo-social.webp",title:"秋冬新品",w:1040,h:1040},
+{order:225,cat:"social",brandId:"gozo",series:"社群",context:"社群・1204-羽絨V.S.羊毛",file:"225-gozo-social.webp",title:"羽絨V.S.羊毛",w:1040,h:1040},
+{order:226,cat:"social",brandId:"gozo",series:"社群",context:"社群・1206-雙12年終盛典",file:"226-gozo-social.webp",title:"雙12年終盛典 2",w:1600,h:1600},
+{order:227,cat:"social",brandId:"gozo",series:"社群",context:"社群・1206-雙12年終盛典",file:"227-gozo-social.webp",title:"雙12年終盛典 3",w:1600,h:1600},
+{order:228,cat:"social",brandId:"gozo",series:"社群",context:"社群・1206-雙12年終盛典",file:"228-gozo-social.webp",title:"雙12年終盛典 4",w:1600,h:1600},
+{order:229,cat:"social",brandId:"gozo",series:"社群",context:"社群・1206-雙12年終盛典",file:"229-gozo-social.webp",title:"雙12年終盛典",w:1600,h:1600},
+{order:230,cat:"social",brandId:"gozo",series:"社群",context:"社群・1212-秋冬新品",file:"230-gozo-social.webp",title:"秋冬新品",w:1040,h:1040},
+{order:231,cat:"social",brandId:"gozo",series:"社群",context:"社群・1225-跨年狂歡趣!",file:"231-gozo-social.webp",title:"跨年狂歡趣!",w:1600,h:1600},
+{order:236,cat:"product",brandId:"outsource",series:"ascara",context:"ascara・產品銷售頁",file:"236-outsource-ascara-01.webp",title:"瑞士小白瓶",w:750,h:3040},
+{order:237,cat:"product",brandId:"outsource",series:"ascara",context:"ascara・產品銷售頁",file:"237-outsource-ascara-02.webp",title:"瑞士自然舒緩面霜",w:750,h:3792},
+{order:238,cat:"product",brandId:"outsource",series:"ascara",context:"ascara・產品銷售頁",file:"238-outsource-ascara-03.webp",title:"策馬特冰川舒緩保濕噴霧",w:750,h:2409},
+{order:239,cat:"product",brandId:"outsource",series:"ascara",context:"ascara・產品銷售頁",file:"239-outsource-ascara-04.webp",title:"阿卡蘭極潤蘋果原萃活膚露",w:750,h:2850},
+{order:240,cat:"print",brandId:"outsource",series:"肉球世界",context:"肉球世界・三折頁DM",file:"240-outsource-paw-world-05.webp",title:"雙面三折頁（內頁）",w:1400,h:990},
+{order:241,cat:"print",brandId:"outsource",series:"肉球世界",context:"肉球世界・三折頁DM",file:"241-outsource-paw-world-06.webp",title:"雙面三折頁（正面）",w:1400,h:990},
+{order:242,cat:"print",brandId:"outsource",series:"肉球世界",context:"肉球世界・標籤",file:"242-outsource-paw-world-07.webp",title:"標籤貼紙",w:1400,h:1070},
+{order:243,cat:"print",brandId:"outsource",series:"肉球世界",context:"肉球世界・海報",file:"243-outsource-paw-world-08.webp",title:"A1 海報",w:1400,h:1982},
+{order:244,cat:"product",brandId:"outsource",series:"肉球世界",context:"肉球世界・產品銷售頁",file:"244-outsource-paw-world-09.webp",title:"產品銷售頁",w:900,h:8128},
+{order:245,cat:"ecommerce",brandId:"outsource",series:"肉球世界",context:"肉球世界・蝦皮",file:"245-outsource-paw-world-10.webp",title:"蝦皮 01",w:1280,h:1280},
+{order:246,cat:"ecommerce",brandId:"outsource",series:"肉球世界",context:"肉球世界・蝦皮",file:"246-outsource-paw-world-11.webp",title:"蝦皮 02",w:1280,h:1280},
+{order:247,cat:"ecommerce",brandId:"outsource",series:"肉球世界",context:"肉球世界・蝦皮",file:"247-outsource-paw-world-12.webp",title:"蝦皮 03",w:1280,h:1280},
+{order:248,cat:"ecommerce",brandId:"outsource",series:"肉球世界",context:"肉球世界・蝦皮",file:"248-outsource-paw-world-13.webp",title:"蝦皮 04",w:1400,h:466},
+{order:249,cat:"ecommerce",brandId:"outsource",series:"肉球世界",context:"肉球世界・蝦皮",file:"249-outsource-paw-world-14.webp",title:"蝦皮 05",w:1400,h:466},
+{order:250,cat:"ecommerce",brandId:"outsource",series:"肉球世界",context:"肉球世界・蝦皮",file:"250-outsource-paw-world-15.webp",title:"蝦皮 06",w:1280,h:1280},
+{order:251,cat:"ecommerce",brandId:"outsource",series:"肉球世界",context:"肉球世界・蝦皮",file:"251-outsource-paw-world-16.webp",title:"蝦皮 07",w:1280,h:1280},
+{order:252,cat:"ecommerce",brandId:"outsource",series:"肉球世界",context:"肉球世界・蝦皮",file:"252-outsource-paw-world-17.webp",title:"蝦皮 08",w:1280,h:1280},
+{order:253,cat:"ecommerce",brandId:"outsource",series:"肉球世界",context:"肉球世界・蝦皮",file:"253-outsource-paw-world-18.webp",title:"蝦皮 09",w:1280,h:1280},
+{order:254,cat:"ecommerce",brandId:"outsource",series:"博客來活動頁",context:"博客來活動頁・活動頁",file:"254-outsource-books-activity-19.webp",title:"博客來活動頁",w:900,h:3906},
+{order:255,cat:"web",brandId:"outsource",series:"Diamondream",context:"Diamondream・網頁架構",file:"255-outsource-diamondream-20.webp",title:"Diamondream 網頁架構",w:1400,h:2149},
+{order:256,cat:"web",brandId:"outsource",series:"BEYOND TIME",context:"BEYOND TIME・網頁架構",file:"256-outsource-beyond-time-21.webp",title:"BEYOND TIME 網頁架構",w:900,h:2909},
+{order:257,cat:"product",brandId:"outsource",series:"UncleWu",context:"UncleWu・產品銷售頁",file:"257-outsource-unclewu-22.webp",title:"2.0胺基酸洗面乳",w:900,h:14202},
+{order:258,cat:"product",brandId:"outsource",series:"UncleWu",context:"UncleWu・產品銷售頁",file:"258-outsource-unclewu-23.webp",title:"極度澎鬆2.0",w:900,h:8201},
+{order:259,cat:"social",brandId:"outsource",series:"UncleWu",context:"UncleWu・社群",file:"259-outsource-unclewu-24.webp",title:"社群 01",w:1040,h:1040},
+{order:260,cat:"social",brandId:"outsource",series:"UncleWu",context:"UncleWu・社群",file:"260-outsource-unclewu-25.webp",title:"社群 02",w:1080,h:1080},
+{order:261,cat:"social",brandId:"outsource",series:"UncleWu",context:"UncleWu・社群",file:"261-outsource-unclewu-26.webp",title:"社群 03",w:1040,h:1040},
+{order:262,cat:"social",brandId:"outsource",series:"UncleWu",context:"UncleWu・社群",file:"262-outsource-unclewu-27.webp",title:"社群 04",w:1040,h:1040},
+{order:263,cat:"social",brandId:"outsource",series:"UncleWu",context:"UncleWu・社群",file:"263-outsource-unclewu-28.webp",title:"社群 05",w:1040,h:1040},
+{order:264,cat:"social",brandId:"outsource",series:"UncleWu",context:"UncleWu・社群",file:"264-outsource-unclewu-29.webp",title:"社群 06",w:1040,h:1040},
+{order:265,cat:"social",brandId:"outsource",series:"UncleWu",context:"UncleWu・社群",file:"265-outsource-unclewu-30.webp",title:"社群 07",w:1040,h:1040},
+{order:266,cat:"social",brandId:"outsource",series:"UncleWu",context:"UncleWu・社群",file:"266-outsource-unclewu-31.webp",title:"社群 08",w:1040,h:1040},
+{order:267,cat:"social",brandId:"outsource",series:"UncleWu",context:"UncleWu・社群",file:"267-outsource-unclewu-32.webp",title:"社群 09",w:1040,h:1040},
+{order:268,cat:"social",brandId:"outsource",series:"UncleWu",context:"UncleWu・社群",file:"268-outsource-unclewu-33.webp",title:"社群 10",w:1040,h:1040},
+{order:269,cat:"social",brandId:"outsource",series:"UncleWu",context:"UncleWu・社群",file:"269-outsource-unclewu-34.webp",title:"社群 11",w:1040,h:1040},
+{order:270,cat:"social",brandId:"outsource",series:"UncleWu",context:"UncleWu・社群",file:"270-outsource-unclewu-35.webp",title:"社群 12",w:1040,h:1040},
+{order:271,cat:"social",brandId:"outsource",series:"UncleWu",context:"UncleWu・社群",file:"271-outsource-unclewu-36.webp",title:"社群 13",w:1040,h:1040},
+{order:272,cat:"social",brandId:"outsource",series:"UncleWu",context:"UncleWu・LINE@",file:"272-outsource-unclewu-37.webp",title:"LINE@ 01",w:1400,h:944},
+{order:273,cat:"social",brandId:"outsource",series:"UncleWu",context:"UncleWu・LINE@",file:"273-outsource-unclewu-38.webp",title:"LINE@ 02",w:1400,h:944},
+{order:274,cat:"social",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・廣告素材",file:"274-outsource-johnny-dessert-39.webp",title:"草莓廣告素材 01",w:1200,h:1200},
+{order:275,cat:"social",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・廣告素材",file:"275-outsource-johnny-dessert-40.webp",title:"草莓廣告素材 02",w:1200,h:1200},
+{order:276,cat:"social",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・廣告素材",file:"276-outsource-johnny-dessert-41.webp",title:"草莓廣告素材 03",w:1200,h:1200},
+{order:277,cat:"social",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・廣告素材",file:"277-outsource-johnny-dessert-42.webp",title:"草莓廣告素材 04",w:1200,h:1200},
+{order:278,cat:"social",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・廣告素材",file:"278-outsource-johnny-dessert-43.webp",title:"草莓廣告素材 05",w:1200,h:1200},
+{order:279,cat:"ecommerce",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・EC電商",file:"279-outsource-johnny-dessert-44.webp",title:"新年好滋味",w:1400,h:788},
+{order:280,cat:"ecommerce",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・EC電商",file:"280-outsource-johnny-dessert-45.webp",title:"預購模式",w:1400,h:788},
+{order:281,cat:"ecommerce",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・EC電商",file:"281-outsource-johnny-dessert-46.webp",title:"花生限量",w:1400,h:788},
+{order:282,cat:"ecommerce",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・EC電商",file:"282-outsource-johnny-dessert-47.webp",title:"莓好時光",w:1400,h:763},
+{order:283,cat:"ecommerce",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・EC電商",file:"283-outsource-johnny-dessert-48.webp",title:"美味認證",w:1400,h:788},
+{order:284,cat:"ecommerce",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・EC電商",file:"284-outsource-johnny-dessert-49.webp",title:"新春活動",w:1280,h:2800},
+{order:285,cat:"ecommerce",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・EC電商",file:"285-outsource-johnny-dessert-50.webp",title:"聖誕活動",w:1400,h:788},
+{order:286,cat:"social",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・社群",file:"286-outsource-johnny-dessert-51.webp",title:"新年禮盒 01",w:1200,h:1200},
+{order:287,cat:"social",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・社群",file:"287-outsource-johnny-dessert-52.webp",title:"新年禮盒 02",w:1200,h:1200},
+{order:288,cat:"social",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・社群",file:"288-outsource-johnny-dessert-53.webp",title:"新年禮盒 03",w:1200,h:1200},
+{order:289,cat:"social",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・社群",file:"289-outsource-johnny-dessert-54.webp",title:"新年禮盒 04",w:1200,h:1200},
+{order:290,cat:"social",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・社群",file:"290-outsource-johnny-dessert-55.webp",title:"新年禮盒 05",w:1200,h:1200},
+{order:291,cat:"social",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・社群",file:"291-outsource-johnny-dessert-56.webp",title:"新年禮盒 06",w:1200,h:1200},
+{order:292,cat:"social",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・社群",file:"292-outsource-johnny-dessert-57.webp",title:"新年禮盒 01",w:1080,h:1080},
+{order:293,cat:"social",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・社群",file:"293-outsource-johnny-dessert-58.webp",title:"新年禮盒 02",w:1080,h:1080},
+{order:294,cat:"social",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・社群",file:"294-outsource-johnny-dessert-59.webp",title:"新年禮盒 03",w:1080,h:1080},
+{order:295,cat:"social",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・社群",file:"295-outsource-johnny-dessert-60.webp",title:"新年禮盒 04",w:1080,h:1080},
+{order:296,cat:"social",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・社群",file:"296-outsource-johnny-dessert-61.webp",title:"法式龍鬚糖 01",w:1080,h:1080},
+{order:297,cat:"social",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・社群",file:"297-outsource-johnny-dessert-62.webp",title:"法式龍鬚糖 02",w:1080,h:1080},
+{order:298,cat:"social",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・社群",file:"298-outsource-johnny-dessert-63.webp",title:"法式龍鬚糖 03",w:1080,h:1080},
+{order:299,cat:"social",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・社群",file:"299-outsource-johnny-dessert-64.webp",title:"法式龍鬚糖 04",w:1080,h:1080},
+{order:300,cat:"social",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・社群",file:"300-outsource-johnny-dessert-65.webp",title:"法式龍鬚糖 05",w:1080,h:1080},
+{order:301,cat:"social",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・社群",file:"301-outsource-johnny-dessert-66.webp",title:"法式龍鬚糖 06",w:1080,h:1080},
+{order:302,cat:"social",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・社群",file:"302-outsource-johnny-dessert-67.webp",title:"糖蔥 01",w:1080,h:1080},
+{order:303,cat:"social",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・社群",file:"303-outsource-johnny-dessert-68.webp",title:"糖蔥 02",w:1080,h:1080},
+{order:304,cat:"social",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・社群",file:"304-outsource-johnny-dessert-69.webp",title:"糖蔥 03",w:1080,h:1080},
+{order:305,cat:"social",brandId:"outsource",series:"強尼甜點",context:"強尼甜點・社群",file:"305-outsource-johnny-dessert-70.webp",title:"糖蔥 04",w:1080,h:1080},
+{order:306,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"306-outsource-social-medical-71.webp",title:"醫美社群 01",w:1080,h:1080},
+{order:307,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"307-outsource-social-medical-72.webp",title:"醫美社群 02",w:1080,h:1080},
+{order:308,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"308-outsource-social-medical-73.webp",title:"醫美社群 03",w:1080,h:1080},
+{order:309,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"309-outsource-social-medical-74.webp",title:"醫美社群 04",w:1080,h:1080},
+{order:310,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"310-outsource-social-medical-75.webp",title:"醫美社群 05",w:1080,h:1080},
+{order:311,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"311-outsource-social-medical-76.webp",title:"醫美社群 06",w:1080,h:1080},
+{order:312,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"312-outsource-social-medical-77.webp",title:"醫美社群 07",w:1080,h:1080},
+{order:313,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"313-outsource-social-medical-78.webp",title:"醫美社群 08",w:1080,h:1080},
+{order:314,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"314-outsource-social-medical-79.webp",title:"醫美社群 09",w:1080,h:1080},
+{order:315,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"315-outsource-social-medical-80.webp",title:"醫美社群 10",w:1080,h:1080},
+{order:316,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"316-outsource-social-medical-81.webp",title:"醫美社群 11",w:1080,h:1080},
+{order:317,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"317-outsource-social-medical-82.webp",title:"醫美社群 12",w:1080,h:1080},
+{order:318,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"318-outsource-social-medical-83.webp",title:"醫美社群 13",w:1080,h:1080},
+{order:319,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"319-outsource-social-medical-84.webp",title:"醫美社群 14",w:1080,h:1080},
+{order:320,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"320-outsource-social-medical-85.webp",title:"醫美社群 15",w:1200,h:1200},
+{order:321,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"321-outsource-social-medical-86.webp",title:"醫美社群 16",w:1200,h:1200},
+{order:322,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"322-outsource-social-medical-87.webp",title:"醫美社群 17",w:1200,h:1200},
+{order:323,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"323-outsource-social-medical-88.webp",title:"醫美社群 18",w:1200,h:1200},
+{order:324,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"324-outsource-social-medical-89.webp",title:"醫美社群 19",w:1200,h:1200},
+{order:325,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"325-outsource-social-medical-90.webp",title:"醫美社群 20",w:1200,h:1200},
+{order:326,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"326-outsource-social-medical-91.webp",title:"醫美社群 21",w:1200,h:1200},
+{order:327,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"327-outsource-social-medical-92.webp",title:"醫美社群 22",w:1200,h:1200},
+{order:328,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"328-outsource-social-medical-93.webp",title:"醫美社群 23",w:1200,h:1200},
+{order:329,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"329-outsource-social-medical-94.webp",title:"醫美社群 24",w:1200,h:1200},
+{order:330,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"330-outsource-social-medical-95.webp",title:"醫美社群 25",w:1200,h:1200},
+{order:331,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"331-outsource-social-medical-96.webp",title:"醫美社群 26",w:1200,h:1200},
+{order:332,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"332-outsource-social-medical-97.webp",title:"醫美社群 27",w:1200,h:1200},
+{order:333,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"333-outsource-social-medical-98.webp",title:"醫美社群 28",w:1200,h:1200},
+{order:334,cat:"social",brandId:"outsource",series:"醫美",context:"醫美・社群",file:"334-outsource-social-medical-99.webp",title:"醫美社群 29",w:1200,h:1200}
+];
+var PAGES = ["home","leborn","neogence","gozo","outsource","about"];
+var PAGE_TITLES = { home:"首頁", leborn:"LE BORN", neogence:"Neogence", gozo:"gozo", outsource:"外包接案", about:"關於"};
+
+function catOf(id){ for (var i=0;i<CATS.length;i++) if (CATS[i].id===id) return CATS[i]; return CATS[0];}
+function brandOf(id){ for (var i=0;i<BRANDS.length;i++) if (BRANDS[i].id===id) return BRANDS[i]; return BRANDS[0];}
+function worksOfBrand(id){ return WORKS.filter(function(w){ return w.brandId===id;});}
+
+/* counts */
+document.querySelectorAll("[data-count-brand]").forEach(function(el){
+el.textContent = worksOfBrand(el.dataset.countBrand).length;
+});
+document.querySelectorAll("[data-total-count]").forEach(function(el){
+el.textContent = WORKS.length;
+});
+
+/* ---------- brand pages: 系列 (grouped, default) + item tabs ---------- */
+var pageState = {}; /* brandId -> {cat, visible, els...} */
+
+function cardEl(work, i, visible){
+var fig = document.createElement("figure");
+fig.className = "card";
+fig.dataset.cat = work.cat;
+fig.dataset.file = work.file;
+fig.style.animationDelay = Math.min(i, 8) * 40 + "ms";
+fig.tabIndex = 0;
+fig.setAttribute("role", "button");
+fig.setAttribute("aria-label", "放大檢視：" + work.title);
+/* 外包接案 / gozo：圖片下方不放作品介紹/標題，只留圖片 */
+var isOutCard = work.brandId === "outsource" || work.brandId === "gozo";
+fig.innerHTML =
+'<div class="frame">' +
+'<img src="assets/' + work.file + '" alt="' + work.title + '" width="' + work.w + '" height="' + work.h + '" loading="lazy" decoding="async">' +
+"</div>" +
+(isOutCard? "":
+"<figcaption>" +
+'<span class="t">' + work.title + "</span>" +
+'<span class="meta">' + work.series + "</span>" +
+"</figcaption>");
+fig.addEventListener("click", function(){ openLightbox(visible, i);});
+fig.addEventListener("keydown", function(e){
+if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openLightbox(visible, i);}
+});
+return fig;
+}
+
+function renderBrandPage(brandId){
+var st = pageState[brandId];
+var all = worksOfBrand(brandId);
+var isOut = brandId === "outsource";
+/* LE BORN / Neogence：品項頁籤＋系列名稱列融合成一排系列按鈕，
+   點選某系列，該系列的 KV 與產品銷售頁一起出現，不再分品項切換。
+   Neogence 的 EC銷售頁 / EC電商不屬系列，保留為選項排在最後，點了只看該類。 */
+var merged = brandId === "leborn" || brandId === "neogence";
+function countSpan(){
+var el = document.createElement("span");
+el.className = "count"; el.setAttribute("aria-live", "polite");
+el.textContent = st.visible.length + " / " + all.length + " 件作品";
+return el;
+}
+if (merged) {
+var seriesNames = [], ecNames = [];
+all.forEach(function(w){
+var bucket = (w.series === "EC銷售頁" || w.series === "EC電商")? ecNames: seriesNames;
+if (bucket.indexOf(w.series) === -1) bucket.push(w.series);
+});
+var options = seriesNames.concat(ecNames);
+if (st.series !== "all" && options.indexOf(st.series) === -1) st.series = "all";
+st.visible = all.filter(function(w){ return st.series === "all" || w.series === st.series;});
+/* Neogence 顯示順序依品項分段：橫式 KV → 產品銷售頁 → EC銷售頁 → EC電商，
+   組內維持現有系列順序（穩定排序）；單一系列同樣 KV 在前、產品頁在後。 */
+if (brandId === "neogence") {
+var rank = { kv:0, product:1, ecsales:2, ecommerce:3 };
+st.visible = st.visible.map(function(w, i){ return { w:w, i:i};})
+.sort(function(a, b){
+var d = (rank[a.w.cat] == null? 9: rank[a.w.cat]) - (rank[b.w.cat] == null? 9: rank[b.w.cat]);
+return d !== 0? d: a.i - b.i;
+})
+.map(function(x){ return x.w;});
+}
+st.itembarEl.style.display = "none";
+st.seriesbarEl.style.display = "";
+st.seriesbarEl.classList.add("merged");
+st.seriesbarEl.innerHTML = "";
+["all"].concat(options).forEach(function(name){
+var b = document.createElement("button");
+b.className = "series-btn"; b.type = "button";
+b.setAttribute("aria-pressed", name === st.series? "true": "false");
+b.textContent = name === "all"? "全部系列": name;
+b.addEventListener("click", function(){ st.series = name; renderBrandPage(brandId);});
+st.seriesbarEl.appendChild(b);
+});
+st.seriesbarEl.appendChild(countSpan());
+} else {
+/* gozo / 外包接案：只留品項頁籤，不放系列名稱 / 品牌名稱那排 */
+var catsPresent = [];
+all.forEach(function(w){
+if (!isOut && w.cat === "kv") return; /* gozo 的 KV 只出現在「系列」頁籤 */
+if (!catsPresent.some(function(c){ return c.id === w.cat;})) catsPresent.push(catOf(w.cat));
+});
+catsPresent.sort(function(a, b){ return CATS.indexOf(a) - CATS.indexOf(b);});
+var defaultCat = isOut? "all": "series";
+if (st.cat !== defaultCat && !catsPresent.some(function(c){ return c.id === st.cat;})) st.cat = defaultCat;
+st.series = "all";
+st.visible = all.filter(function(w){
+return isOut? (st.cat === "all" || w.cat === st.cat):
+(st.cat === "series"? w.cat === "kv": w.cat === st.cat);
+});
+st.seriesbarEl.style.display = "none";
+st.itembarEl.style.display = "";
+st.itembarEl.innerHTML = "";
+[{ id:defaultCat, label:isOut? "全部作品": "系列"}].concat(catsPresent).forEach(function(c){
+var b = document.createElement("button");
+b.className = "brand-btn"; b.type = "button"; b.dataset.cat = c.id;
+b.setAttribute("aria-pressed", c.id === st.cat? "true": "false");
+b.textContent = c.label;
+b.addEventListener("click", function(){ st.cat = c.id; renderBrandPage(brandId);});
+st.itembarEl.appendChild(b);
+});
+st.itembarEl.appendChild(countSpan());
+}
+/* wall: LE BORN 依系列分組加標題；gozo「系列」依 19冬/19春/19春夏分組；
+   外包接案依品牌分組；Neogence 一律照順序平排；其餘品項模式為單一平排。
+   Frames are uniform, images and captions centered, caption 8pt below image. */
+st.wallEl.innerHTML = "";
+if (isOut || brandId === "leborn" || (brandId === "gozo" && st.cat === "series")) {
+var groups = [];
+st.visible.forEach(function(work, i){
+var g = null;
+for (var j = 0; j < groups.length; j++) if (groups[j].name === work.series) g = groups[j];
+if (!g) { g = { name: work.series, items: []}; groups.push(g);}
+g.items.push({ work: work, i: i});
+});
+groups.forEach(function(g){
+var sec = document.createElement("section");
+sec.className = "series-group";
+sec.innerHTML = '<div class="series-head"><h3>' + g.name + '</h3>' +
+'<span class="cnt">' + g.items.length + ' 件</span></div>';
+var grid = document.createElement("div");
+grid.className = (isOut || brandId === "gozo")? "gallery no-cap": "gallery";
+g.items.forEach(function(it){ grid.appendChild(cardEl(it.work, it.i, st.visible));});
+sec.appendChild(grid);
+st.wallEl.appendChild(sec);
+});
+} else {
+var sec2 = document.createElement("section");
+sec2.className = "series-group";
+var grid2 = document.createElement("div");
+grid2.className = brandId === "gozo"? "gallery no-cap": "gallery";
+st.visible.forEach(function(work, i){ grid2.appendChild(cardEl(work, i, st.visible));});
+sec2.appendChild(grid2);
+st.wallEl.appendChild(sec2);
+}
+st.emptyEl.style.display = st.visible.length? "none": "block";
+}
+
+BRANDS.forEach(function(b){
+var host = document.querySelector('[data-brand-page="' + b.id + '"]');
+/* LE BORN: the full-series wide KV is the page-head visual
+   (page-head only, not counted in the 22 works on the wall below). */
+var isLeborn = b.id === "leborn";
+host.innerHTML =
+'<div class="page-head">' +
+'<div class="sec-rule"><span class="no">' + b.no + '</span><span class="eyebrow">' + b.en + ' — ' + worksOfBrand(b.id).length + ' Works</span></div>' +
+'<div class="sec-title-row"><h2>' + b.label + '</h2>' +
+'<p class="sec-note">' + b.note + '</p></div>' +
+(isLeborn?
+'<figure class="brand-hero"><img src="assets/home-01.webp" alt="LE BORN 全系列（橫式）" width="1600" height="900" decoding="async">' +
+'<figcaption><span>全系列</span></figcaption></figure>': "") +
+'</div>' +
+'<div class="brandbar itembar" role="group" aria-label="品項篩選"></div>' +
+'<div class="seriesbar" role="group" aria-label="系列篩選"></div>' +
+'<div class="wall"></div>' +
+'<p class="empty">目前篩選下沒有作品。</p>';
+pageState[b.id] = {
+cat: b.id === "outsource"? "all": "series", series: "all", visible: [], rendered: false,
+itembarEl: host.querySelector(".itembar"),
+seriesbarEl: host.querySelector(".seriesbar"),
+wallEl: host.querySelector(".wall"),
+emptyEl: host.querySelector(".empty")
+};
+});
+
+function resetBrandPage(brandId){
+if (!pageState[brandId]) return;
+pageState[brandId].cat = brandId === "outsource"? "all": "series";
+pageState[brandId].series = "all";
+pageState[brandId].rendered = true;
+renderBrandPage(brandId);
+}
+
+/* ---------- page switching ---------- */
+var currentPage = null;
+var pendingScroll = null; /* 首頁精選點擊的落點：{page, file}，file 為空則捲到篩選列 */
+function showPage(id){
+if (PAGES.indexOf(id) === -1) id = "home";
+PAGES.forEach(function(p){
+document.getElementById("page-" + p).classList.toggle("active", p === id);
+});
+document.querySelectorAll("#pagenav>.nav-btn").forEach(function(b){
+if (b.dataset.goto === id) b.setAttribute("aria-current", "page");
+else b.removeAttribute("aria-current");
+});
+var activeBtn = document.querySelector('#pagenav>.nav-btn[aria-current="page"]');
+if (activeBtn) activeBtn.scrollIntoView({ block:"nearest", inline:"center", behavior:"smooth"});
+document.title = (id === "home"? "": PAGE_TITLES[id] + "｜") +
+"Brody — Brand & E-commerce Visual Designer｜作品集";
+if (pageState[id] && !pageState[id].rendered) resetBrandPage(id);
+if (currentPage!== id) window.scrollTo(0, 0);
+currentPage = id;
+if (pendingScroll && pendingScroll.page === id) {
+var ps = pendingScroll; pendingScroll = null;
+var targetEl = null;
+if (ps.file) targetEl = document.querySelector('#page-' + id + ' .card[data-file="' + ps.file + '"]');
+if (!targetEl && pageState[id]) {
+var pst = pageState[id];
+targetEl = pst.seriesbarEl.style.display !== "none"? pst.seriesbarEl: pst.itembarEl;
+}
+if (targetEl) targetEl.scrollIntoView({ block: ps.file? "center": "start"});
+}
+}
+function gotoPage(id, target){
+/* 首頁精選圖帶 target：直接選到該系列/品項；其餘入口進品牌頁重置為全部/系列 */
+var st = pageState[id];
+if (st && target && (target.series || target.cat)) {
+if (target.series) st.series = target.series;
+if (target.cat) st.cat = target.cat;
+st.rendered = true;
+renderBrandPage(id);
+pendingScroll = { page: id, file: target.file || null};
+} else {
+if (st) resetBrandPage(id);
+pendingScroll = null;
+}
+if (location.hash === "#" + id) { showPage(id); if (!target) window.scrollTo(0, 0);}
+else location.hash = id;
+}
+document.querySelectorAll("[data-goto]").forEach(function(el){
+el.addEventListener("click", function(){
+gotoPage(el.dataset.goto, (el.dataset.series || el.dataset.cat)?
+{ series: el.dataset.series, cat: el.dataset.cat, file: el.dataset.file}: null);
+});
+});
+window.addEventListener("hashchange", function(){
+showPage(location.hash.replace("#", "") || "home");
+});
+showPage(location.hash.replace("#", "") || "home");
+
+/* ---------- lightbox ---------- */
+var lb = document.getElementById("lightbox");
+var lbImg = document.getElementById("lbImg");
+var lbMeta = document.getElementById("lbMeta");
+var lbTitle = document.getElementById("lbTitle");
+var lbSub = document.getElementById("lbSub");
+var lbIndex = document.getElementById("lbIndex");
+var lbHint = document.getElementById("lbHint");
+var lbScroll = document.getElementById("lbScroll");
+var lbZoom = document.getElementById("lbZoom");
+var lbList = [], lbPos = 0, lastFocus = null;
+
+function showLightbox(){
+var work = lbList[lbPos];
+if (!work) return;
+var isLong = work.h / work.w > 2.2;
+lbImg.src = "assets/" + work.file;
+lbImg.alt = work.title;
+/* 外包接案 / gozo 燈箱不顯示標題/說明，只留圖片與上下張、關閉（長圖放大捲動按鈕保留） */
+var isOutLb = work.brandId === "outsource" || work.brandId === "gozo";
+lbMeta.style.display = isOutLb? "none": "";
+if (isOutLb) { lb.setAttribute("aria-label", brandOf(work.brandId).label + "作品大圖"); lb.removeAttribute("aria-labelledby");}
+else { lb.removeAttribute("aria-label"); lb.setAttribute("aria-labelledby", "lbTitle");}
+lbTitle.textContent = isOutLb? "": work.title;
+lbSub.textContent = isOutLb? "":
+brandOf(work.brandId).label + "・" + work.series;
+lbIndex.textContent = isOutLb? "": (lbPos + 1) + " / " + lbList.length;
+lbHint.textContent = isOutLb? "": (isLong? "完整長圖 · 可放大捲動": "完整展示 · 不裁切");
+lbZoom.hidden =!isLong;
+lbScroll.classList.remove("zoom");
+lbZoom.textContent = "放大捲動看細節";
+lbScroll.scrollTop = 0;
+}
+function openLightbox(list, i){
+lbList = list; lbPos = i;
+lastFocus = document.activeElement;
+lb.hidden = false;
+lb.classList.add("open");
+document.body.style.overflow = "hidden";
+showLightbox();
+document.getElementById("lbClose").focus();
+}
+function closeLightbox(){
+lb.classList.remove("open");
+lb.hidden = true;
+document.body.style.overflow = "";
+lbImg.removeAttribute("src");
+if (lastFocus && lastFocus.focus) lastFocus.focus();
+}
+function step(d){
+lbPos = (lbPos + d + lbList.length) % lbList.length;
+showLightbox();
+}
+lbZoom.addEventListener("click", function(){
+var zoomed = lbScroll.classList.toggle("zoom");
+lbZoom.textContent = zoomed? "回到完整顯示": "放大捲動看細節";
+lbScroll.scrollTop = 0;
+});
+document.getElementById("lbClose").addEventListener("click", closeLightbox);
+document.getElementById("lbPrev").addEventListener("click", function(){ step(-1);});
+document.getElementById("lbNext").addEventListener("click", function(){ step(1);});
+lb.addEventListener("click", function(e){ if (e.target === lb) closeLightbox();});
+document.addEventListener("keydown", function(e){
+if (!lb.classList.contains("open")) return;
+if (e.key === "Escape") closeLightbox();
+else if (e.key === "ArrowLeft") step(-1);
+else if (e.key === "ArrowRight") step(1);
+});
+var touchX = null;
+lb.addEventListener("touchstart", function(e){ touchX = e.changedTouches[0].clientX;}, { passive:true});
+lb.addEventListener("touchend", function(e){
+if (touchX === null || lbScroll.classList.contains("zoom")) return;
+var dx = e.changedTouches[0].clientX - touchX;
+if (Math.abs(dx) > 56) step(dx < 0? 1: -1);
+touchX = null;
+}, { passive:true});
+</script>
+</body>
+</html>
