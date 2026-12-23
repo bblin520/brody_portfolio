@@ -7,7 +7,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23424242'/%3E%3Ctext x='32' y='45' font-family='Archivo,Arial,sans-serif' font-size='40' font-weight='600' fill='%23FFFFFF' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23424242'/%3E%3Ctext x='32' y='45' font-family='Archivo,Arial,sans-serif' font-size='40' font-weight='600' fill='%23FFFFFF' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
 <title>Brody — Graphic Designer｜作品集</title>
-<meta name="description" content="Brody 作品集：LE BORN、Neogence、gozo 與外包接案，共 259 件品牌與電商視覺設計，依系列與品項篩選、圖片完整展示。">
+<meta name="description" content="Brody 作品集：LE BORN、Neogence、gozo 與外包接案，共 259 件品牌與電商視覺設計，依系列與品項篩選。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Noto+Sans+TC:wght@400&display=swap" rel="stylesheet">
@@ -31,7 +31,7 @@ font-size:16px;line-height:1.75;letter-spacing:.02em;
 -webkit-font-smoothing:antialiased;
 padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
 }
-/* 所有圖片完整展示：contain、不裁切、不拉伸，容器透明讓底色透出 */
+/* 所有圖片完整呈現：contain、不裁切、不拉伸，容器透明讓底色透出 */
 img{display:block;max-width:100%;object-fit:contain;object-position:center center;background:transparent}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 a{color:var(--ink)}
@@ -79,7 +79,7 @@ text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:6px;backg
 .hero-link:hover{border-bottom-color:var(--hover)}
 /* 手機版專用：第一張大 KV 提到簡介下方，首屏就看得到作品圖（桌機隱藏，用品牌分區原位置） */
 .hero-kv{display:none}
-/* 精選四張：格狀排列、格間留白、無邊框陰影、等高框架完整展示 */
+/* 精選四張：格狀排列、格間留白、無邊框陰影、等高框架完整呈現 */
 .featured{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
 gap:clamp(20px,2.4vw,32px);padding-bottom:clamp(8px,2vw,20px)}
 .feat{display:block;width:100%;text-align:center;padding:0}
@@ -246,11 +246,14 @@ display:flex;align-items:center;justify-content:center;background:transparent}
 .lb-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
 padding:14px clamp(16px,4vw,40px) calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
 font-size:12px;letter-spacing:.2em}
-.lb-hint{opacity:.75;letter-spacing:.12em}
-.lb-zoom{padding:8px 16px;min-height:38px;background:var(--box);color:var(--paper);
-font-size:13px;letter-spacing:.14em;transition:background 0.25s ease,color 0.25s ease}
-.lb-zoom:hover{background:var(--hover);color:var(--dark)}
-.lb-zoom[hidden]{display:none}
+.lb-scroll.can-zoom img{cursor:zoom-in}
+.lb-scroll.zoom img{cursor:zoom-out}
+.back-top{position:fixed;right:clamp(16px,3vw,32px);bottom:calc(20px + env(safe-area-inset-bottom,0px));
+z-index:50;width:48px;height:48px;display:grid;place-items:center;background:var(--dark);color:var(--paper);
+font-size:20px;line-height:1;opacity:0;pointer-events:none;transform:translateY(8px);
+transition:opacity 0.25s ease,transform 0.25s ease,background 0.25s ease,color 0.25s ease}
+.back-top.show{opacity:1;pointer-events:auto;transform:none}
+.back-top:hover{background:var(--hover);color:var(--dark)}
 
 @media (max-width:1020px){
 .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -477,9 +480,9 @@ html{scroll-behavior:auto}
 <p class="sec-note">10 年以上品牌與電商視覺設計，從包裝、系列 KV、產品銷售頁到零售陳列與拍攝美術指導。</p></div>
 </div>
 <div class="about-bio">
-<p class="eyebrow">Biography</p>
-<p class="hero-intro">我是擁有 10 年以上經驗的品牌與電商視覺設計師，作品橫跨美妝保養、時尚電商、寵物、甜點與醫美產業。在 Neogence 從包裝設計、新品 KV、產品銷售頁到 EC 全通路視覺全程包辦，並主導新品牌 LE BORN 視覺系統建立；亦負責 gozo 季節主視覺與電商檔期，並接案協助多個品牌完成銷售頁與社群素材。近年結合 AI 輔助設計流程，提升產出效率與創意探索，讓品牌視覺兼顧美感、一致性與銷售節奏。</p>
-<p class="hero-intro-en" lang="en">I am a brand and e-commerce visual designer with over 10 years of experience across beauty and skincare, fashion e-commerce, pet, dessert, and medical aesthetics. At Neogence, I handled everything end to end, from packaging design and product key visuals to sales pages and full-channel EC visuals, and led the visual system for the new brand LE BORN. I also created seasonal key visuals and e-commerce campaigns for gozo, and have helped various brands with sales pages and social assets on a freelance basis. In recent years, I have integrated AI-assisted workflows into my design process to improve efficiency and creative exploration, balancing aesthetics, consistency, and sales rhythm.</p>
+<p class="eyebrow">Resume</p>
+<p class="hero-intro">我是平面設計師（Graphic Designer），擁有 10 年以上品牌與電商視覺設計經驗，作品橫跨美妝保養、時尚電商、寵物、甜點與醫美產業。在 Neogence 從包裝設計、新品 KV、產品銷售頁到 EC 全通路視覺全程獨立負責，並主導建立新品牌 LE BORN 的視覺系統；亦負責 gozo 季節主視覺與電商檔期，並接案協助多個品牌完成銷售頁與社群素材。近年將 AI 輔助工作流程融入設計，提升產出效率、拓展創意探索，讓品牌視覺兼顧美感、一致性與銷售節奏。</p>
+<p class="hero-intro-en" lang="en">I am a graphic designer with over 10 years of experience in brand and e-commerce visual design, across beauty and skincare, fashion e-commerce, pet care, dessert brands, and medical aesthetics. At Neogence, I handled everything end to end, from packaging design and product key visuals to sales pages and e-commerce visuals across all channels, and led the development of the visual system for the new brand LE BORN. I also created seasonal key visuals and e-commerce campaigns for gozo, and have created sales pages and social media assets for a range of brands on a freelance basis. In recent years, I have integrated AI-assisted workflows into my design process to work more efficiently and explore ideas more broadly, balancing aesthetics and consistency in step with the pace of sales campaigns.</p>
 </div>
 <div class="about-grid">
 <div>
@@ -515,6 +518,8 @@ html{scroll-behavior:auto}
 </div>
 </footer>
 
+<button class="back-top" id="backTop" type="button" aria-label="返回最上面">↑</button>
+
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
 <div class="lb-head">
 <div class="lb-meta" id="lbMeta">
@@ -530,8 +535,6 @@ html{scroll-behavior:auto}
 </div>
 <div class="lb-foot">
 <span id="lbIndex"></span>
-<span class="lb-hint" id="lbHint"></span>
-<button class="lb-zoom" id="lbZoom" type="button" hidden>放大捲動看細節</button>
 </div>
 </div>
 
@@ -1070,9 +1073,7 @@ var lbMeta = document.getElementById("lbMeta");
 var lbTitle = document.getElementById("lbTitle");
 var lbSub = document.getElementById("lbSub");
 var lbIndex = document.getElementById("lbIndex");
-var lbHint = document.getElementById("lbHint");
 var lbScroll = document.getElementById("lbScroll");
-var lbZoom = document.getElementById("lbZoom");
 var lbList = [], lbPos = 0, lastFocus = null;
 
 function showLightbox(){
@@ -1081,7 +1082,7 @@ if (!work) return;
 var isLong = work.h / work.w > 2.2;
 lbImg.src = "assets/" + work.file;
 lbImg.alt = work.title;
-/* 外包接案 / gozo 燈箱不顯示標題/說明，只留圖片與上下張、關閉（長圖放大捲動按鈕保留） */
+/* 外包接案 / gozo 燈箱不顯示標題/說明，只留圖片與上下張、關閉 */
 var isOutLb = work.brandId === "outsource" || work.brandId === "gozo";
 lbMeta.style.display = isOutLb? "none": "";
 if (isOutLb) { lb.setAttribute("aria-label", brandOf(work.brandId).label + "作品大圖"); lb.removeAttribute("aria-labelledby");}
@@ -1090,10 +1091,8 @@ lbTitle.textContent = isOutLb? "": work.title;
 lbSub.textContent = isOutLb? "":
 brandOf(work.brandId).label + "・" + work.series;
 lbIndex.textContent = isOutLb? "": (lbPos + 1) + " / " + lbList.length;
-lbHint.textContent = isOutLb? "": (isLong? "完整長圖 · 可放大捲動": "完整展示 · 不裁切");
-lbZoom.hidden =!isLong;
 lbScroll.classList.remove("zoom");
-lbZoom.textContent = "放大捲動看細節";
+lbScroll.classList.toggle("can-zoom", isLong);
 lbScroll.scrollTop = 0;
 }
 function openLightbox(list, i){
@@ -1116,9 +1115,9 @@ function step(d){
 lbPos = (lbPos + d + lbList.length) % lbList.length;
 showLightbox();
 }
-lbZoom.addEventListener("click", function(){
-var zoomed = lbScroll.classList.toggle("zoom");
-lbZoom.textContent = zoomed? "回到完整顯示": "放大捲動看細節";
+lbImg.addEventListener("click", function(){
+if (!lbScroll.classList.contains("can-zoom")) return;
+lbScroll.classList.toggle("zoom");
 lbScroll.scrollTop = 0;
 });
 document.getElementById("lbClose").addEventListener("click", closeLightbox);
@@ -1139,6 +1138,16 @@ var dx = e.changedTouches[0].clientX - touchX;
 if (Math.abs(dx) > 56) step(dx < 0? 1: -1);
 touchX = null;
 }, { passive:true});
+/* ---------- back to top ---------- */
+var backTop = document.getElementById("backTop");
+function toggleBackTop(){
+var nearBottom = document.documentElement.scrollHeight - window.scrollY - window.innerHeight < 600;
+backTop.classList.toggle("show", nearBottom && window.scrollY > 400);
+}
+window.addEventListener("scroll", toggleBackTop, { passive:true});
+window.addEventListener("resize", toggleBackTop);
+toggleBackTop();
+backTop.addEventListener("click", function(){ window.scrollTo({ top:0, behavior:"smooth"});});
 </script>
 </body>
 </html>
